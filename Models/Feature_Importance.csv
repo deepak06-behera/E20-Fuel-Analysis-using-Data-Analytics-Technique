@@ -1,0 +1,11 @@
+Feature,Importance
+num__vehicle_age_years_2026,0.47551498488898286
+cat__is_e20_compliant_design_Yes,0.2949210082228888
+cat__is_e20_compliant_design_No,0.12852933753629156
+cat__city_tier_Tier-2,0.015825429003562264
+cat__city_tier_Tier-1,0.015282318162652376
+cat__vehicle_type_Two-Wheeler,0.015220760575135172
+cat__vehicle_type_Car,0.014639682589214591
+cat__owner_gender_Female,0.013768809047385167
+cat__owner_gender_Male,0.013220230645670034
+cat__city_tier_Tier-3+/Rural,0.013077439328217167

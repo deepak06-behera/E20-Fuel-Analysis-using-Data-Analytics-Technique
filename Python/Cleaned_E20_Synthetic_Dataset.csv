@@ -1,0 +1,1201 @@
+vehicle_id,manufacture_year,vehicle_age_years_2026,vehicle_type,is_e20_compliant_design,city_tier,owner_gender,baseline_mileage_kmpl_pre_e20,simulated_mileage_kmpl_post_e20,simulated_mileage_loss_pct,mileage_drop_over_10pct,unusual_wear_tear_reported,Vehicle_Age_Group,Mileage_Loss_Category,Performance_Rating,Risk_Level
+V0001,2020,6,Two-Wheeler,No,Tier-3+/Rural,Male,31.09,28.27,9.1,No,Yes,4-6 Years,Moderate,Good,Medium
+V0002,2022,4,Two-Wheeler,No,Tier-2,Female,38.02,36.06,5.2,No,Yes,4-6 Years,Moderate,Good,Medium
+V0003,2024,2,Car,Yes,Tier-1,Male,16.37,15.91,2.8,No,No,0-3 Years,Low,Excellent,Low
+V0004,2022,4,Two-Wheeler,No,Tier-2,Male,28.16,26.15,7.1,No,No,4-6 Years,Moderate,Good,Medium
+V0005,2025,1,Two-Wheeler,Yes,Tier-1,Female,40.65,39.59,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0006,2022,4,Two-Wheeler,No,Tier-2,Female,43.02,40.12,6.8,No,No,4-6 Years,Moderate,Good,Medium
+V0007,2023,3,Car,Yes,Tier-2,Male,11.42,11.11,2.7,No,No,0-3 Years,Low,Excellent,Low
+V0008,2014,12,Car,No,Tier-1,Male,17.15,14.34,16.4,Yes,No,10+ Years,Very High,Poor,High
+V0009,2022,4,Car,No,Tier-1,Male,13.02,11.89,8.6,No,Yes,4-6 Years,Moderate,Good,Medium
+V0010,2019,7,Car,No,Tier-2,Male,18.72,18.09,3.4,No,Yes,7-10 Years,Low,Excellent,Low
+V0011,2020,6,Car,No,Tier-1,Female,16.9,15.75,6.8,No,Yes,4-6 Years,Moderate,Good,Medium
+V0012,2021,5,Car,No,Tier-3+/Rural,Male,17.14,16.38,4.4,No,No,4-6 Years,Low,Excellent,Low
+V0013,2025,1,Two-Wheeler,Yes,Tier-2,Male,44.45,43.01,3.2,No,No,0-3 Years,Low,Excellent,Low
+V0014,2026,0,Car,Yes,Tier-2,Male,13.7,13.22,3.5,No,No,,Low,Excellent,Low
+V0015,2017,9,Two-Wheeler,No,Tier-1,Male,38.86,32.97,15.2,Yes,No,7-10 Years,Very High,Poor,High
+V0016,2022,4,Car,No,Tier-2,Male,21.31,19.9,6.6,No,No,4-6 Years,Moderate,Good,Medium
+V0017,2022,4,Two-Wheeler,No,Tier-3+/Rural,Male,53.08,47.91,9.7,No,No,4-6 Years,Moderate,Good,Medium
+V0018,2018,8,Car,No,Tier-1,Male,13.31,12.3,7.6,No,No,7-10 Years,Moderate,Good,Medium
+V0019,2014,12,Car,No,Tier-1,Female,17.02,15.51,8.9,No,No,10+ Years,Moderate,Good,Medium
+V0020,2012,14,Two-Wheeler,No,Tier-1,Male,44.65,36.91,17.3,Yes,No,10+ Years,Very High,Poor,High
+V0021,2022,4,Two-Wheeler,No,Tier-1,Male,45.94,40.68,11.5,Yes,No,4-6 Years,High,Average,High
+V0022,2020,6,Car,No,Tier-2,Male,20.39,17.97,11.8,Yes,No,4-6 Years,High,Average,High
+V0023,2026,0,Car,Yes,Tier-2,Male,13.78,13.45,2.4,No,No,,Low,Excellent,Low
+V0024,2019,7,Two-Wheeler,No,Tier-2,Male,51.94,45.43,12.5,Yes,No,7-10 Years,High,Average,High
+V0025,2026,0,Two-Wheeler,Yes,Tier-1,Male,48.61,47.39,2.5,No,No,,Low,Excellent,Low
+V0026,2019,7,Car,No,Tier-1,Female,17.19,15.31,11.0,Yes,No,7-10 Years,High,Average,High
+V0027,2023,3,Car,Yes,Tier-1,Male,13.7,13.36,2.5,No,No,0-3 Years,Low,Excellent,Low
+V0028,2014,12,Car,No,Tier-3+/Rural,Male,13.57,11.81,13.0,Yes,Yes,10+ Years,High,Average,High
+V0029,2020,6,Two-Wheeler,No,Tier-2,Male,65.0,63.87,1.7,No,No,4-6 Years,Low,Excellent,Low
+V0030,2023,3,Car,Yes,Tier-1,Male,19.57,19.05,2.7,No,No,0-3 Years,Low,Excellent,Low
+V0031,2024,2,Car,Yes,Tier-3+/Rural,Female,20.54,19.9,3.1,No,No,0-3 Years,Low,Excellent,Low
+V0032,2023,3,Two-Wheeler,Yes,Tier-1,Male,52.79,51.42,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0033,2012,14,Car,No,Tier-1,Female,16.4,12.81,21.9,Yes,Yes,10+ Years,Very High,Poor,High
+V0034,2018,8,Car,No,Tier-1,Female,15.07,14.24,5.5,No,No,7-10 Years,Moderate,Good,Medium
+V0035,2012,14,Car,No,Tier-3+/Rural,Male,20.05,17.75,11.5,Yes,No,10+ Years,High,Average,High
+V0036,2014,12,Car,No,Tier-2,Male,18.14,16.34,9.9,No,No,10+ Years,Moderate,Good,Medium
+V0037,2021,5,Car,No,Tier-2,Male,13.05,12.1,7.3,No,No,4-6 Years,Moderate,Good,Medium
+V0038,2022,4,Car,No,Tier-1,Female,12.9,11.34,12.1,Yes,No,4-6 Years,High,Average,High
+V0039,2022,4,Two-Wheeler,No,Tier-1,Male,48.31,41.82,13.4,Yes,No,4-6 Years,High,Average,High
+V0040,2023,3,Two-Wheeler,Yes,Tier-2,Male,43.9,42.89,2.3,No,No,0-3 Years,Low,Excellent,Low
+V0041,2022,4,Car,No,Tier-1,Female,15.92,14.83,6.8,No,No,4-6 Years,Moderate,Good,Medium
+V0042,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Female,33.36,32.74,1.8,No,No,0-3 Years,Low,Excellent,Low
+V0043,2012,14,Car,No,Tier-2,Male,18.28,14.64,19.9,Yes,Yes,10+ Years,Very High,Poor,High
+V0044,2017,9,Two-Wheeler,No,Tier-1,Male,37.94,30.71,19.0,Yes,No,7-10 Years,Very High,Poor,High
+V0045,2021,5,Car,No,Tier-2,Female,10.21,9.32,8.7,No,No,4-6 Years,Moderate,Good,Medium
+V0046,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Male,46.75,46.0,1.6,No,No,0-3 Years,Low,Excellent,Low
+V0047,2010,16,Car,No,Tier-2,Female,18.08,15.95,11.8,Yes,Yes,10+ Years,High,Average,High
+V0048,2020,6,Two-Wheeler,No,Tier-2,Male,51.02,46.17,9.5,No,No,4-6 Years,Moderate,Good,Medium
+V0049,2021,5,Car,No,Tier-3+/Rural,Male,14.04,12.54,10.6,Yes,No,4-6 Years,High,Average,High
+V0050,2012,14,Two-Wheeler,No,Tier-1,Female,49.87,47.52,4.7,No,No,10+ Years,Low,Excellent,Low
+V0051,2019,7,Car,No,Tier-3+/Rural,Male,16.07,14.77,8.0,No,Yes,7-10 Years,Moderate,Good,Medium
+V0052,2024,2,Two-Wheeler,Yes,Tier-1,Male,53.79,51.31,4.6,No,No,0-3 Years,Low,Excellent,Low
+V0053,2021,5,Car,No,Tier-2,Male,22.07,20.23,8.3,No,No,4-6 Years,Moderate,Good,Medium
+V0054,2017,9,Two-Wheeler,No,Tier-3+/Rural,Male,48.01,38.07,20.7,Yes,No,7-10 Years,Very High,Poor,High
+V0055,2023,3,Two-Wheeler,Yes,Tier-2,Female,55.17,53.16,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0056,2018,8,Two-Wheeler,No,Tier-2,Male,26.23,24.73,5.7,No,Yes,7-10 Years,Moderate,Good,Medium
+V0057,2023,3,Car,Yes,Tier-2,Male,17.16,16.7,2.7,No,No,0-3 Years,Low,Excellent,Low
+V0058,2018,8,Car,No,Tier-1,Male,17.2,15.72,8.6,No,No,7-10 Years,Moderate,Good,Medium
+V0059,2021,5,Car,No,Tier-1,Female,16.91,15.87,6.1,No,No,4-6 Years,Moderate,Good,Medium
+V0060,2019,7,Car,No,Tier-1,Male,21.06,19.78,6.1,No,No,7-10 Years,Moderate,Good,Medium
+V0061,2017,9,Two-Wheeler,No,Tier-2,Female,33.4,26.46,20.8,Yes,Yes,7-10 Years,Very High,Poor,High
+V0062,2024,2,Two-Wheeler,Yes,Tier-1,Female,56.29,55.15,2.0,No,No,0-3 Years,Low,Excellent,Low
+V0063,2016,10,Two-Wheeler,No,Tier-1,Male,35.63,28.91,18.9,Yes,Yes,7-10 Years,Very High,Poor,High
+V0064,2014,12,Car,No,Tier-3+/Rural,Female,18.68,16.43,12.0,Yes,No,10+ Years,High,Average,High
+V0065,2018,8,Two-Wheeler,No,Tier-1,Male,43.13,39.28,8.9,No,No,7-10 Years,Moderate,Good,Medium
+V0066,2022,4,Two-Wheeler,No,Tier-1,Male,42.45,37.92,10.7,Yes,Yes,4-6 Years,High,Average,High
+V0067,2023,3,Two-Wheeler,Yes,Tier-1,Male,32.53,31.75,2.4,No,No,0-3 Years,Low,Excellent,Low
+V0068,2026,0,Car,Yes,Tier-1,Female,16.6,16.01,3.6,No,No,,Low,Excellent,Low
+V0069,2018,8,Car,No,Tier-2,Female,16.36,15.9,2.9,No,No,7-10 Years,Low,Excellent,Low
+V0070,2019,7,Two-Wheeler,No,Tier-1,Female,53.43,47.92,10.3,Yes,No,7-10 Years,High,Average,High
+V0071,2015,11,Car,No,Tier-1,Female,15.76,15.3,2.9,No,No,10+ Years,Low,Excellent,Low
+V0072,2020,6,Car,No,Tier-3+/Rural,Male,14.0,12.83,8.3,No,No,4-6 Years,Moderate,Good,Medium
+V0073,2026,0,Two-Wheeler,Yes,Tier-3+/Rural,Female,44.76,43.03,3.9,No,No,,Low,Excellent,Low
+V0074,2022,4,Two-Wheeler,No,Tier-2,Female,58.5,52.15,10.9,Yes,Yes,4-6 Years,High,Average,High
+V0075,2021,5,Two-Wheeler,No,Tier-3+/Rural,Male,25.0,23.72,5.1,No,No,4-6 Years,Moderate,Good,Medium
+V0076,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,37.34,35.29,5.5,No,No,7-10 Years,Moderate,Good,Medium
+V0077,2024,2,Car,Yes,Tier-1,Male,14.31,13.97,2.3,No,No,0-3 Years,Low,Excellent,Low
+V0078,2020,6,Car,No,Tier-2,Female,16.89,15.27,9.6,No,No,4-6 Years,Moderate,Good,Medium
+V0079,2015,11,Car,No,Tier-2,Male,18.97,18.05,4.9,No,No,10+ Years,Low,Excellent,Low
+V0080,2018,8,Two-Wheeler,No,Tier-1,Female,43.99,40.05,9.0,No,No,7-10 Years,Moderate,Good,Medium
+V0081,2013,13,Car,No,Tier-1,Male,15.99,13.52,15.4,Yes,No,10+ Years,Very High,Poor,High
+V0082,2016,10,Two-Wheeler,No,Tier-1,Male,45.52,39.72,12.7,Yes,No,7-10 Years,High,Average,High
+V0083,2011,15,Car,No,Tier-2,Male,10.19,8.52,16.4,Yes,No,10+ Years,Very High,Poor,High
+V0084,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,43.11,38.94,9.7,No,Yes,7-10 Years,Moderate,Good,Medium
+V0085,2021,5,Car,No,Tier-2,Female,14.71,13.63,7.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0086,2018,8,Car,No,Tier-1,Male,15.6,15.1,3.2,No,No,7-10 Years,Low,Excellent,Low
+V0087,2019,7,Car,No,Tier-1,Female,14.5,13.13,9.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V0088,2025,1,Car,Yes,Tier-1,Male,16.41,16.08,2.0,No,No,0-3 Years,Low,Excellent,Low
+V0089,2022,4,Two-Wheeler,No,Tier-2,Female,48.69,45.15,7.3,No,Yes,4-6 Years,Moderate,Good,Medium
+V0090,2020,6,Car,No,Tier-3+/Rural,Male,15.03,13.46,10.4,Yes,Yes,4-6 Years,High,Average,High
+V0091,2017,9,Car,No,Tier-3+/Rural,Male,16.88,13.44,20.4,Yes,No,7-10 Years,Very High,Poor,High
+V0092,2024,2,Two-Wheeler,Yes,Tier-3+/Rural,Male,49.73,48.26,3.0,No,No,0-3 Years,Low,Excellent,Low
+V0093,2017,9,Two-Wheeler,No,Tier-3+/Rural,Male,54.36,45.39,16.5,Yes,No,7-10 Years,Very High,Poor,High
+V0094,2018,8,Car,No,Tier-3+/Rural,Male,21.44,20.44,4.7,No,No,7-10 Years,Low,Excellent,Low
+V0095,2024,2,Car,Yes,Tier-2,Female,16.02,15.5,3.2,No,No,0-3 Years,Low,Excellent,Low
+V0096,2020,6,Car,No,Tier-1,Male,21.35,19.46,8.8,No,Yes,4-6 Years,Moderate,Good,Medium
+V0097,2022,4,Two-Wheeler,No,Tier-1,Male,39.36,34.36,12.7,Yes,No,4-6 Years,High,Average,High
+V0098,2021,5,Car,No,Tier-1,Male,16.92,15.67,7.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0099,2021,5,Car,No,Tier-1,Male,15.8,14.5,8.3,No,No,4-6 Years,Moderate,Good,Medium
+V0100,2018,8,Car,No,Tier-1,Male,14.13,12.41,12.2,Yes,No,7-10 Years,High,Average,High
+V0101,2017,9,Two-Wheeler,No,Tier-3+/Rural,Male,41.33,35.72,13.6,Yes,No,7-10 Years,High,Average,High
+V0102,2018,8,Car,No,Tier-1,Female,18.69,17.63,5.7,No,No,7-10 Years,Moderate,Good,Medium
+V0103,2015,11,Two-Wheeler,No,Tier-3+/Rural,Female,49.68,37.02,25.5,Yes,No,10+ Years,Very High,Poor,High
+V0104,2023,3,Car,Yes,Tier-2,Male,15.05,14.76,1.9,No,No,0-3 Years,Low,Excellent,Low
+V0105,2017,9,Two-Wheeler,No,Tier-2,Male,32.18,27.77,13.7,Yes,No,7-10 Years,High,Average,High
+V0106,2020,6,Car,No,Tier-2,Male,18.98,17.07,10.0,Yes,No,4-6 Years,Moderate,Average,High
+V0107,2023,3,Car,Yes,Tier-1,Male,19.68,19.03,3.3,No,No,0-3 Years,Low,Excellent,Low
+V0108,2022,4,Car,No,Tier-2,Male,14.0,12.82,8.4,No,No,4-6 Years,Moderate,Good,Medium
+V0109,2019,7,Two-Wheeler,No,Tier-1,Female,46.3,42.39,8.4,No,No,7-10 Years,Moderate,Good,Medium
+V0110,2020,6,Two-Wheeler,No,Tier-3+/Rural,Male,48.33,44.32,8.3,No,No,4-6 Years,Moderate,Good,Medium
+V0111,2026,0,Car,Yes,Tier-1,Male,20.58,20.19,1.9,No,No,,Low,Excellent,Low
+V0112,2021,5,Car,No,Tier-1,Female,19.44,16.43,15.5,Yes,Yes,4-6 Years,Very High,Poor,High
+V0113,2023,3,Two-Wheeler,Yes,Tier-2,Male,51.76,50.32,2.8,No,No,0-3 Years,Low,Excellent,Low
+V0114,2024,2,Car,Yes,Tier-2,Female,15.21,14.66,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0115,2022,4,Car,No,Tier-1,Male,13.21,12.15,8.0,No,No,4-6 Years,Moderate,Good,Medium
+V0116,2016,10,Car,No,Tier-2,Male,15.2,13.31,12.4,Yes,No,7-10 Years,High,Average,High
+V0117,2020,6,Two-Wheeler,No,Tier-1,Female,48.07,44.4,7.6,No,Yes,4-6 Years,Moderate,Good,Medium
+V0118,2014,12,Two-Wheeler,No,Tier-2,Female,58.75,54.62,7.0,No,No,10+ Years,Moderate,Good,Medium
+V0119,2021,5,Two-Wheeler,No,Tier-1,Female,51.29,46.92,8.5,No,No,4-6 Years,Moderate,Good,Medium
+V0120,2025,1,Two-Wheeler,Yes,Tier-1,Male,54.72,53.3,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0121,2020,6,Car,No,Tier-1,Female,16.86,14.75,12.5,Yes,Yes,4-6 Years,High,Average,High
+V0122,2019,7,Car,No,Tier-1,Male,17.86,16.9,5.4,No,No,7-10 Years,Moderate,Good,Medium
+V0123,2012,14,Car,No,Tier-1,Male,17.31,15.34,11.4,Yes,No,10+ Years,High,Average,High
+V0124,2025,1,Car,Yes,Tier-1,Male,19.53,19.12,2.1,No,No,0-3 Years,Low,Excellent,Low
+V0125,2014,12,Car,No,Tier-1,Male,10.71,8.52,20.5,Yes,Yes,10+ Years,Very High,Poor,High
+V0126,2012,14,Car,No,Tier-1,Male,19.57,17.59,10.1,Yes,No,10+ Years,High,Average,High
+V0127,2017,9,Car,No,Tier-2,Male,15.06,12.57,16.5,Yes,No,7-10 Years,Very High,Poor,High
+V0128,2013,13,Two-Wheeler,No,Tier-1,Female,42.55,34.74,18.4,Yes,Yes,10+ Years,Very High,Poor,High
+V0129,2019,7,Car,No,Tier-2,Female,12.03,11.0,8.6,No,Yes,7-10 Years,Moderate,Good,Medium
+V0130,2020,6,Car,No,Tier-3+/Rural,Female,16.01,15.24,4.9,No,Yes,4-6 Years,Low,Excellent,Low
+V0131,2018,8,Two-Wheeler,No,Tier-1,Male,50.76,48.27,4.9,No,Yes,7-10 Years,Low,Excellent,Low
+V0132,2012,14,Two-Wheeler,No,Tier-3+/Rural,Female,34.25,28.13,17.9,Yes,No,10+ Years,Very High,Poor,High
+V0133,2014,12,Two-Wheeler,No,Tier-1,Male,43.83,40.18,8.3,No,No,10+ Years,Moderate,Good,Medium
+V0134,2019,7,Two-Wheeler,No,Tier-1,Male,44.54,40.0,10.2,Yes,No,7-10 Years,High,Average,High
+V0135,2013,13,Two-Wheeler,No,Tier-2,Female,49.99,42.73,14.5,Yes,No,10+ Years,High,Average,High
+V0136,2022,4,Car,No,Tier-2,Male,17.52,15.74,10.1,Yes,Yes,4-6 Years,High,Average,High
+V0137,2016,10,Car,No,Tier-3+/Rural,Male,18.33,15.38,16.1,Yes,No,7-10 Years,Very High,Poor,High
+V0138,2018,8,Two-Wheeler,No,Tier-1,Male,36.35,34.09,6.2,No,No,7-10 Years,Moderate,Good,Medium
+V0139,2019,7,Car,No,Tier-2,Male,14.39,13.52,6.1,No,No,7-10 Years,Moderate,Good,Medium
+V0140,2019,7,Car,No,Tier-1,Female,18.78,16.69,11.1,Yes,No,7-10 Years,High,Average,High
+V0141,2010,16,Car,No,Tier-1,Male,20.08,16.96,15.5,Yes,Yes,10+ Years,Very High,Poor,High
+V0142,2014,12,Car,No,Tier-1,Male,11.07,10.89,1.6,No,No,10+ Years,Low,Excellent,Low
+V0143,2023,3,Car,Yes,Tier-3+/Rural,Male,17.84,17.19,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0144,2010,16,Car,No,Tier-1,Male,18.88,16.36,13.3,Yes,No,10+ Years,High,Average,High
+V0145,2020,6,Two-Wheeler,No,Tier-3+/Rural,Female,53.83,48.23,10.4,Yes,No,4-6 Years,High,Average,High
+V0146,2020,6,Two-Wheeler,No,Tier-2,Female,40.28,34.97,13.2,Yes,No,4-6 Years,High,Average,High
+V0147,2018,8,Car,No,Tier-2,Female,18.83,17.12,9.1,No,Yes,7-10 Years,Moderate,Good,Medium
+V0148,2019,7,Two-Wheeler,No,Tier-2,Female,36.29,31.94,12.0,Yes,No,7-10 Years,High,Average,High
+V0149,2022,4,Car,No,Tier-3+/Rural,Male,15.46,14.0,9.5,No,No,4-6 Years,Moderate,Good,Medium
+V0150,2023,3,Two-Wheeler,Yes,Tier-1,Female,48.14,45.93,4.6,No,No,0-3 Years,Low,Excellent,Low
+V0151,2017,9,Two-Wheeler,No,Tier-1,Male,39.34,35.71,9.2,No,Yes,7-10 Years,Moderate,Good,Medium
+V0152,2018,8,Car,No,Tier-2,Male,14.12,12.85,9.0,No,No,7-10 Years,Moderate,Good,Medium
+V0153,2017,9,Two-Wheeler,No,Tier-1,Male,49.08,40.72,17.0,Yes,Yes,7-10 Years,Very High,Poor,High
+V0154,2020,6,Two-Wheeler,No,Tier-1,Male,42.99,39.37,8.4,No,No,4-6 Years,Moderate,Good,Medium
+V0155,2021,5,Two-Wheeler,No,Tier-1,Female,40.72,35.65,12.5,Yes,No,4-6 Years,High,Average,High
+V0156,2017,9,Two-Wheeler,No,Tier-1,Female,39.77,34.97,12.1,Yes,No,7-10 Years,High,Average,High
+V0157,2018,8,Two-Wheeler,No,Tier-1,Female,47.71,40.46,15.2,Yes,Yes,7-10 Years,Very High,Poor,High
+V0158,2024,2,Car,Yes,Tier-1,Male,16.95,16.08,5.1,No,No,0-3 Years,Moderate,Good,Medium
+V0159,2012,14,Two-Wheeler,No,Tier-3+/Rural,Male,41.37,35.05,15.3,Yes,Yes,10+ Years,Very High,Poor,High
+V0160,2019,7,Two-Wheeler,No,Tier-1,Female,34.31,30.65,10.7,Yes,Yes,7-10 Years,High,Average,High
+V0161,2022,4,Two-Wheeler,No,Tier-3+/Rural,Male,45.62,39.88,12.6,Yes,No,4-6 Years,High,Average,High
+V0162,2015,11,Car,No,Tier-3+/Rural,Male,13.98,12.77,8.7,No,No,10+ Years,Moderate,Good,Medium
+V0163,2012,14,Two-Wheeler,No,Tier-1,Male,42.43,38.99,8.1,No,No,10+ Years,Moderate,Good,Medium
+V0164,2015,11,Car,No,Tier-2,Female,15.77,12.67,19.7,Yes,Yes,10+ Years,Very High,Poor,High
+V0165,2024,2,Two-Wheeler,Yes,Tier-2,Female,50.98,49.31,3.3,No,No,0-3 Years,Low,Excellent,Low
+V0166,2010,16,Car,No,Tier-2,Male,17.45,14.35,17.8,Yes,No,10+ Years,Very High,Poor,High
+V0167,2016,10,Two-Wheeler,No,Tier-1,Male,49.42,42.48,14.1,Yes,Yes,7-10 Years,High,Average,High
+V0168,2012,14,Two-Wheeler,No,Tier-1,Male,43.07,41.67,3.3,No,Yes,10+ Years,Low,Excellent,Low
+V0169,2014,12,Car,No,Tier-1,Male,18.18,15.79,13.1,Yes,No,10+ Years,High,Average,High
+V0170,2021,5,Car,No,Tier-2,Male,15.84,14.77,6.7,No,No,4-6 Years,Moderate,Good,Medium
+V0171,2017,9,Car,No,Tier-3+/Rural,Male,19.49,15.95,18.1,Yes,No,7-10 Years,Very High,Poor,High
+V0172,2020,6,Two-Wheeler,No,Tier-2,Male,45.16,39.75,12.0,Yes,Yes,4-6 Years,High,Average,High
+V0173,2021,5,Two-Wheeler,No,Tier-2,Male,38.71,34.56,10.7,Yes,No,4-6 Years,High,Average,High
+V0174,2023,3,Car,Yes,Tier-3+/Rural,Male,15.9,15.36,3.4,No,No,0-3 Years,Low,Excellent,Low
+V0175,2010,16,Car,No,Tier-2,Male,19.89,17.75,10.8,Yes,Yes,10+ Years,High,Average,High
+V0176,2023,3,Car,Yes,Tier-1,Male,16.48,15.89,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0177,2021,5,Car,No,Tier-3+/Rural,Female,15.4,13.72,10.9,Yes,No,4-6 Years,High,Average,High
+V0178,2015,11,Two-Wheeler,No,Tier-1,Male,41.2,33.13,19.6,Yes,Yes,10+ Years,Very High,Poor,High
+V0179,2022,4,Two-Wheeler,No,Tier-1,Female,38.3,32.42,15.4,Yes,No,4-6 Years,Very High,Poor,High
+V0180,2023,3,Car,Yes,Tier-2,Male,12.91,12.74,1.3,No,No,0-3 Years,Low,Excellent,Low
+V0181,2017,9,Two-Wheeler,No,Tier-3+/Rural,Male,48.38,42.46,12.3,Yes,Yes,7-10 Years,High,Average,High
+V0182,2024,2,Car,Yes,Tier-1,Male,17.71,17.31,2.3,No,No,0-3 Years,Low,Excellent,Low
+V0183,2019,7,Two-Wheeler,No,Tier-2,Male,41.78,37.8,9.5,No,No,7-10 Years,Moderate,Good,Medium
+V0184,2021,5,Car,No,Tier-1,Male,19.82,18.03,9.0,No,No,4-6 Years,Moderate,Good,Medium
+V0185,2026,0,Two-Wheeler,Yes,Tier-1,Female,53.57,52.09,2.8,No,No,,Low,Excellent,Low
+V0186,2018,8,Two-Wheeler,No,Tier-1,Female,30.52,26.83,12.1,Yes,No,7-10 Years,High,Average,High
+V0187,2023,3,Car,Yes,Tier-2,Male,17.67,17.34,1.9,No,Yes,0-3 Years,Low,Excellent,Low
+V0188,2018,8,Two-Wheeler,No,Tier-3+/Rural,Male,64.55,60.76,5.9,No,No,7-10 Years,Moderate,Good,Medium
+V0189,2023,3,Two-Wheeler,Yes,Tier-1,Female,25.0,24.51,2.0,No,No,0-3 Years,Low,Excellent,Low
+V0190,2021,5,Car,No,Tier-1,Male,15.58,14.35,7.9,No,No,4-6 Years,Moderate,Good,Medium
+V0191,2016,10,Car,No,Tier-1,Male,13.07,11.97,8.5,No,No,7-10 Years,Moderate,Good,Medium
+V0192,2019,7,Two-Wheeler,No,Tier-1,Female,42.88,39.08,8.9,No,Yes,7-10 Years,Moderate,Good,Medium
+V0193,2018,8,Car,No,Tier-2,Male,18.42,16.85,8.5,No,No,7-10 Years,Moderate,Good,Medium
+V0194,2013,13,Car,No,Tier-2,Male,20.43,18.29,10.5,Yes,Yes,10+ Years,High,Average,High
+V0195,2012,14,Car,No,Tier-2,Male,17.12,14.05,17.9,Yes,Yes,10+ Years,Very High,Poor,High
+V0196,2018,8,Two-Wheeler,No,Tier-1,Male,37.71,34.39,8.8,No,No,7-10 Years,Moderate,Good,Medium
+V0197,2011,15,Car,No,Tier-2,Male,15.11,12.27,18.8,Yes,No,10+ Years,Very High,Poor,High
+V0198,2015,11,Car,No,Tier-1,Female,14.57,12.65,13.1,Yes,No,10+ Years,High,Average,High
+V0199,2022,4,Two-Wheeler,No,Tier-1,Male,35.53,32.36,8.9,No,No,4-6 Years,Moderate,Good,Medium
+V0200,2022,4,Car,No,Tier-3+/Rural,Female,14.84,13.76,7.3,No,Yes,4-6 Years,Moderate,Good,Medium
+V0201,2022,4,Two-Wheeler,No,Tier-2,Female,60.94,55.47,9.0,No,No,4-6 Years,Moderate,Good,Medium
+V0202,2018,8,Car,No,Tier-3+/Rural,Female,12.82,11.39,11.1,Yes,Yes,7-10 Years,High,Average,High
+V0203,2024,2,Two-Wheeler,Yes,Tier-3+/Rural,Male,43.9,42.76,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0204,2021,5,Two-Wheeler,No,Tier-2,Male,41.82,37.4,10.6,Yes,No,4-6 Years,High,Average,High
+V0205,2015,11,Car,No,Tier-3+/Rural,Male,18.66,16.73,10.3,Yes,No,10+ Years,High,Average,High
+V0206,2015,11,Two-Wheeler,No,Tier-1,Male,59.18,48.88,17.4,Yes,Yes,10+ Years,Very High,Poor,High
+V0207,2021,5,Car,No,Tier-1,Female,18.01,16.7,7.3,No,No,4-6 Years,Moderate,Good,Medium
+V0208,2016,10,Car,No,Tier-1,Male,14.4,11.83,17.8,Yes,No,7-10 Years,Very High,Poor,High
+V0209,2020,6,Car,No,Tier-1,Female,16.05,14.58,9.2,No,No,4-6 Years,Moderate,Good,Medium
+V0210,2026,0,Two-Wheeler,Yes,Tier-1,Male,41.81,39.92,4.5,No,Yes,,Low,Excellent,Low
+V0211,2010,16,Car,No,Tier-1,Male,18.42,16.09,12.7,Yes,Yes,10+ Years,High,Average,High
+V0212,2011,15,Car,No,Tier-2,Male,18.39,17.03,7.4,No,Yes,10+ Years,Moderate,Good,Medium
+V0213,2026,0,Car,Yes,Tier-3+/Rural,Female,21.73,21.21,2.4,No,No,,Low,Excellent,Low
+V0214,2021,5,Car,No,Tier-2,Male,13.89,13.22,4.8,No,No,4-6 Years,Low,Excellent,Low
+V0215,2015,11,Car,No,Tier-1,Male,13.04,12.03,7.8,No,No,10+ Years,Moderate,Good,Medium
+V0216,2024,2,Car,Yes,Tier-2,Female,13.83,13.33,3.6,No,Yes,0-3 Years,Low,Excellent,Low
+V0217,2024,2,Car,Yes,Tier-1,Male,15.24,14.78,3.0,No,No,0-3 Years,Low,Excellent,Low
+V0218,2020,6,Car,No,Tier-1,Male,8.94,8.26,7.6,No,No,4-6 Years,Moderate,Good,Medium
+V0219,2021,5,Two-Wheeler,No,Tier-1,Male,35.14,32.39,7.8,No,No,4-6 Years,Moderate,Good,Medium
+V0220,2017,9,Car,No,Tier-1,Male,14.37,12.74,11.3,Yes,No,7-10 Years,High,Average,High
+V0221,2012,14,Two-Wheeler,No,Tier-1,Male,41.01,32.23,21.4,Yes,Yes,10+ Years,Very High,Poor,High
+V0222,2021,5,Car,No,Tier-3+/Rural,Male,17.06,15.9,6.8,No,No,4-6 Years,Moderate,Good,Medium
+V0223,2018,8,Car,No,Tier-2,Male,14.2,13.48,5.0,No,No,7-10 Years,Low,Good,Medium
+V0224,2021,5,Car,No,Tier-2,Male,17.77,15.75,11.4,Yes,No,4-6 Years,High,Average,High
+V0225,2023,3,Car,Yes,Tier-1,Male,18.17,17.66,2.8,No,No,0-3 Years,Low,Excellent,Low
+V0226,2011,15,Car,No,Tier-3+/Rural,Male,13.69,10.52,23.2,Yes,No,10+ Years,Very High,Poor,High
+V0227,2021,5,Two-Wheeler,No,Tier-2,Male,38.72,35.84,7.4,No,No,4-6 Years,Moderate,Good,Medium
+V0228,2017,9,Car,No,Tier-1,Male,9.32,7.66,17.8,Yes,No,7-10 Years,Very High,Poor,High
+V0229,2023,3,Car,Yes,Tier-2,Male,12.73,12.21,4.1,No,No,0-3 Years,Low,Excellent,Low
+V0230,2017,9,Two-Wheeler,No,Tier-2,Male,57.92,51.17,11.7,Yes,No,7-10 Years,High,Average,High
+V0231,2021,5,Car,No,Tier-1,Male,16.22,15.12,6.8,No,Yes,4-6 Years,Moderate,Good,Medium
+V0232,2020,6,Car,No,Tier-1,Female,13.16,11.69,11.2,Yes,No,4-6 Years,High,Average,High
+V0233,2019,7,Car,No,Tier-2,Female,14.46,12.91,10.7,Yes,No,7-10 Years,High,Average,High
+V0234,2021,5,Car,No,Tier-1,Male,12.32,11.74,4.8,No,No,4-6 Years,Low,Excellent,Low
+V0235,2022,4,Car,No,Tier-1,Male,16.51,15.59,5.6,No,No,4-6 Years,Moderate,Good,Medium
+V0236,2020,6,Two-Wheeler,No,Tier-1,Male,57.0,56.21,1.4,No,Yes,4-6 Years,Low,Excellent,Low
+V0237,2022,4,Two-Wheeler,No,Tier-3+/Rural,Female,54.52,48.64,10.8,Yes,No,4-6 Years,High,Average,High
+V0238,2026,0,Car,Yes,Tier-1,Male,16.04,15.6,2.7,No,No,,Low,Excellent,Low
+V0239,2019,7,Two-Wheeler,No,Tier-1,Male,46.47,42.52,8.5,No,Yes,7-10 Years,Moderate,Good,Medium
+V0240,2020,6,Two-Wheeler,No,Tier-1,Male,38.74,37.22,3.9,No,No,4-6 Years,Low,Excellent,Low
+V0241,2010,16,Car,No,Tier-3+/Rural,Male,14.78,12.86,13.0,Yes,Yes,10+ Years,High,Average,High
+V0242,2023,3,Two-Wheeler,Yes,Tier-2,Male,35.83,34.93,2.5,No,No,0-3 Years,Low,Excellent,Low
+V0243,2020,6,Two-Wheeler,No,Tier-3+/Rural,Female,41.5,38.6,7.0,No,No,4-6 Years,Moderate,Good,Medium
+V0244,2019,7,Two-Wheeler,No,Tier-1,Female,47.0,42.6,9.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V0245,2014,12,Two-Wheeler,No,Tier-1,Male,29.71,24.77,16.6,Yes,Yes,10+ Years,Very High,Poor,High
+V0246,2024,2,Car,Yes,Tier-2,Male,13.04,12.35,5.3,No,No,0-3 Years,Moderate,Good,Medium
+V0247,2019,7,Car,No,Tier-1,Male,18.04,16.42,8.9,No,No,7-10 Years,Moderate,Good,Medium
+V0248,2021,5,Car,No,Tier-3+/Rural,Male,17.92,15.71,12.3,Yes,Yes,4-6 Years,High,Average,High
+V0249,2015,11,Car,No,Tier-3+/Rural,Male,13.58,12.19,10.3,Yes,No,10+ Years,High,Average,High
+V0250,2025,1,Car,Yes,Tier-2,Male,18.55,18.3,1.3,No,No,0-3 Years,Low,Excellent,Low
+V0251,2016,10,Two-Wheeler,No,Tier-3+/Rural,Female,48.68,42.64,12.4,Yes,No,7-10 Years,High,Average,High
+V0252,2016,10,Car,No,Tier-2,Female,11.77,10.97,6.8,No,No,7-10 Years,Moderate,Good,Medium
+V0253,2023,3,Car,Yes,Tier-1,Male,17.37,16.84,3.0,No,No,0-3 Years,Low,Excellent,Low
+V0254,2024,2,Two-Wheeler,Yes,Tier-2,Male,43.29,42.33,2.2,No,No,0-3 Years,Low,Excellent,Low
+V0255,2016,10,Car,No,Tier-1,Male,15.32,14.52,5.2,No,No,7-10 Years,Moderate,Good,Medium
+V0256,2019,7,Car,No,Tier-3+/Rural,Male,15.89,13.63,14.2,Yes,Yes,7-10 Years,High,Average,High
+V0257,2022,4,Two-Wheeler,No,Tier-1,Male,52.35,48.48,7.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0258,2024,2,Car,Yes,Tier-1,Male,17.83,17.59,1.4,No,Yes,0-3 Years,Low,Excellent,Low
+V0259,2019,7,Car,No,Tier-2,Male,15.87,14.01,11.7,Yes,No,7-10 Years,High,Average,High
+V0260,2020,6,Car,No,Tier-1,Female,16.5,15.38,6.8,No,Yes,4-6 Years,Moderate,Good,Medium
+V0261,2022,4,Two-Wheeler,No,Tier-1,Male,49.77,43.66,12.3,Yes,No,4-6 Years,High,Average,High
+V0262,2022,4,Car,No,Tier-2,Male,12.54,11.68,6.8,No,No,4-6 Years,Moderate,Good,Medium
+V0263,2022,4,Car,No,Tier-1,Male,13.32,12.33,7.4,No,No,4-6 Years,Moderate,Good,Medium
+V0264,2020,6,Car,No,Tier-2,Female,9.37,8.43,10.0,Yes,No,4-6 Years,Moderate,Average,High
+V0265,2014,12,Car,No,Tier-1,Male,17.69,14.74,16.7,Yes,No,10+ Years,Very High,Poor,High
+V0266,2024,2,Two-Wheeler,Yes,Tier-1,Male,36.97,35.58,3.8,No,Yes,0-3 Years,Low,Excellent,Low
+V0267,2023,3,Car,Yes,Tier-1,Male,16.4,15.92,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0268,2023,3,Two-Wheeler,Yes,Tier-2,Male,56.79,54.78,3.5,No,No,0-3 Years,Low,Excellent,Low
+V0269,2014,12,Car,No,Tier-3+/Rural,Female,17.81,14.72,17.4,Yes,Yes,10+ Years,Very High,Poor,High
+V0270,2016,10,Car,No,Tier-1,Male,12.39,10.54,14.9,Yes,No,7-10 Years,High,Average,High
+V0271,2022,4,Two-Wheeler,No,Tier-3+/Rural,Female,49.2,44.98,8.6,No,No,4-6 Years,Moderate,Good,Medium
+V0272,2011,15,Car,No,Tier-2,Male,21.01,19.44,7.5,No,Yes,10+ Years,Moderate,Good,Medium
+V0273,2026,0,Car,Yes,Tier-2,Male,21.14,20.38,3.6,No,No,,Low,Excellent,Low
+V0274,2019,7,Two-Wheeler,No,Tier-2,Male,50.29,45.7,9.1,No,No,7-10 Years,Moderate,Good,Medium
+V0275,2022,4,Car,No,Tier-2,Male,17.01,15.69,7.8,No,No,4-6 Years,Moderate,Good,Medium
+V0276,2024,2,Car,Yes,Tier-3+/Rural,Male,12.98,12.43,4.3,No,Yes,0-3 Years,Low,Excellent,Low
+V0277,2019,7,Two-Wheeler,No,Tier-2,Male,50.57,48.18,4.7,No,No,7-10 Years,Low,Excellent,Low
+V0278,2018,8,Car,No,Tier-2,Male,15.53,13.36,13.9,Yes,No,7-10 Years,High,Average,High
+V0279,2021,5,Car,No,Tier-1,Female,17.68,16.1,8.9,No,No,4-6 Years,Moderate,Good,Medium
+V0280,2020,6,Car,No,Tier-1,Female,14.1,12.7,10.0,No,No,4-6 Years,Moderate,Average,High
+V0281,2019,7,Car,No,Tier-2,Male,15.48,14.27,7.8,No,No,7-10 Years,Moderate,Good,Medium
+V0282,2021,5,Car,No,Tier-1,Male,16.49,15.83,4.0,No,No,4-6 Years,Low,Excellent,Low
+V0283,2025,1,Two-Wheeler,Yes,Tier-1,Female,41.37,40.19,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0284,2019,7,Car,No,Tier-1,Male,17.48,15.73,10.0,Yes,No,7-10 Years,Moderate,Average,High
+V0285,2016,10,Two-Wheeler,No,Tier-1,Female,58.88,48.85,17.0,Yes,No,7-10 Years,Very High,Poor,High
+V0286,2019,7,Car,No,Tier-2,Male,11.97,10.96,8.4,No,No,7-10 Years,Moderate,Good,Medium
+V0287,2019,7,Car,No,Tier-2,Female,20.87,20.37,2.4,No,No,7-10 Years,Low,Excellent,Low
+V0288,2015,11,Car,No,Tier-1,Male,23.47,21.81,7.1,No,Yes,10+ Years,Moderate,Good,Medium
+V0289,2015,11,Two-Wheeler,No,Tier-1,Male,42.6,32.7,23.2,Yes,No,10+ Years,Very High,Poor,High
+V0290,2021,5,Car,No,Tier-1,Male,12.03,11.34,5.7,No,No,4-6 Years,Moderate,Good,Medium
+V0291,2018,8,Car,No,Tier-1,Male,13.68,11.86,13.3,Yes,No,7-10 Years,High,Average,High
+V0292,2025,1,Two-Wheeler,Yes,Tier-2,Female,39.94,39.11,2.1,No,No,0-3 Years,Low,Excellent,Low
+V0293,2017,9,Two-Wheeler,No,Tier-2,Female,59.98,52.07,13.2,Yes,No,7-10 Years,High,Average,High
+V0294,2014,12,Car,No,Tier-2,Male,12.36,10.28,16.8,Yes,Yes,10+ Years,Very High,Poor,High
+V0295,2022,4,Two-Wheeler,No,Tier-2,Male,59.15,55.28,6.5,No,No,4-6 Years,Moderate,Good,Medium
+V0296,2024,2,Car,Yes,Tier-3+/Rural,Male,16.59,15.83,4.6,No,No,0-3 Years,Low,Excellent,Low
+V0297,2017,9,Car,No,Tier-2,Male,18.59,15.93,14.3,Yes,No,7-10 Years,High,Average,High
+V0298,2016,10,Car,No,Tier-2,Male,14.97,12.56,16.1,Yes,No,7-10 Years,Very High,Poor,High
+V0299,2016,10,Car,No,Tier-2,Female,11.31,9.86,12.8,Yes,No,7-10 Years,High,Average,High
+V0300,2020,6,Car,No,Tier-1,Female,17.86,15.9,11.0,Yes,No,4-6 Years,High,Average,High
+V0301,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,35.66,30.76,13.7,Yes,No,7-10 Years,High,Average,High
+V0302,2017,9,Car,No,Tier-1,Male,15.75,13.64,13.4,Yes,No,7-10 Years,High,Average,High
+V0303,2012,14,Two-Wheeler,No,Tier-1,Male,38.84,30.38,21.8,Yes,No,10+ Years,Very High,Poor,High
+V0304,2020,6,Two-Wheeler,No,Tier-3+/Rural,Male,44.24,41.07,7.2,No,No,4-6 Years,Moderate,Good,Medium
+V0305,2025,1,Two-Wheeler,Yes,Tier-2,Male,35.12,33.8,3.8,No,No,0-3 Years,Low,Excellent,Low
+V0306,2021,5,Two-Wheeler,No,Tier-1,Male,57.46,51.44,10.5,Yes,Yes,4-6 Years,High,Average,High
+V0307,2020,6,Two-Wheeler,No,Tier-1,Male,54.24,51.1,5.8,No,No,4-6 Years,Moderate,Good,Medium
+V0308,2014,12,Two-Wheeler,No,Tier-1,Male,44.75,38.05,15.0,Yes,No,10+ Years,High,Poor,High
+V0309,2017,9,Car,No,Tier-2,Female,20.51,17.63,14.0,Yes,No,7-10 Years,High,Average,High
+V0310,2018,8,Car,No,Tier-1,Male,12.84,12.01,6.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V0311,2022,4,Car,No,Tier-3+/Rural,Male,14.34,12.9,10.1,Yes,No,4-6 Years,High,Average,High
+V0312,2024,2,Car,Yes,Tier-3+/Rural,Male,16.47,15.96,3.1,No,No,0-3 Years,Low,Excellent,Low
+V0313,2024,2,Car,Yes,Tier-2,Female,14.31,13.89,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0314,2026,0,Two-Wheeler,Yes,Tier-2,Male,39.83,38.66,2.9,No,No,,Low,Excellent,Low
+V0315,2026,0,Car,Yes,Tier-1,Male,15.44,14.99,2.9,No,No,,Low,Excellent,Low
+V0316,2025,1,Two-Wheeler,Yes,Tier-1,Male,40.02,38.96,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0317,2013,13,Car,No,Tier-2,Male,16.2,13.83,14.6,Yes,No,10+ Years,High,Average,High
+V0318,2015,11,Car,No,Tier-1,Male,16.51,14.68,11.1,Yes,No,10+ Years,High,Average,High
+V0319,2018,8,Car,No,Tier-1,Female,18.8,15.61,17.0,Yes,No,7-10 Years,Very High,Poor,High
+V0320,2020,6,Car,No,Tier-1,Male,17.18,16.36,4.8,No,No,4-6 Years,Low,Excellent,Low
+V0321,2014,12,Car,No,Tier-1,Male,17.38,15.41,11.4,Yes,No,10+ Years,High,Average,High
+V0322,2023,3,Car,Yes,Tier-1,Male,16.96,16.54,2.5,No,No,0-3 Years,Low,Excellent,Low
+V0323,2021,5,Car,No,Tier-2,Female,15.44,13.1,15.1,Yes,No,4-6 Years,Very High,Poor,High
+V0324,2020,6,Car,No,Tier-3+/Rural,Female,13.85,13.15,5.0,No,Yes,4-6 Years,Low,Good,Medium
+V0325,2015,11,Car,No,Tier-2,Female,16.87,14.18,15.9,Yes,No,10+ Years,Very High,Poor,High
+V0326,2017,9,Car,No,Tier-3+/Rural,Male,15.0,12.73,15.1,Yes,No,7-10 Years,Very High,Poor,High
+V0327,2015,11,Car,No,Tier-1,Female,21.07,17.8,15.5,Yes,Yes,10+ Years,Very High,Poor,High
+V0328,2023,3,Car,Yes,Tier-3+/Rural,Male,20.03,19.18,4.2,No,No,0-3 Years,Low,Excellent,Low
+V0329,2021,5,Car,No,Tier-2,Male,17.9,15.63,12.6,Yes,Yes,4-6 Years,High,Average,High
+V0330,2022,4,Car,No,Tier-1,Male,17.14,15.83,7.6,No,No,4-6 Years,Moderate,Good,Medium
+V0331,2018,8,Car,No,Tier-3+/Rural,Female,15.74,14.23,9.6,No,No,7-10 Years,Moderate,Good,Medium
+V0332,2018,8,Two-Wheeler,No,Tier-1,Male,41.38,39.97,3.4,No,No,7-10 Years,Low,Excellent,Low
+V0333,2019,7,Two-Wheeler,No,Tier-1,Male,53.74,48.74,9.3,No,No,7-10 Years,Moderate,Good,Medium
+V0334,2022,4,Two-Wheeler,No,Tier-1,Male,38.93,36.35,6.6,No,No,4-6 Years,Moderate,Good,Medium
+V0335,2022,4,Car,No,Tier-1,Male,16.69,15.28,8.4,No,No,4-6 Years,Moderate,Good,Medium
+V0336,2016,10,Car,No,Tier-1,Male,17.41,16.29,6.4,No,No,7-10 Years,Moderate,Good,Medium
+V0337,2025,1,Car,Yes,Tier-2,Male,18.76,18.13,3.4,No,Yes,0-3 Years,Low,Excellent,Low
+V0338,2014,12,Two-Wheeler,No,Tier-3+/Rural,Female,41.3,38.67,6.4,No,Yes,10+ Years,Moderate,Good,Medium
+V0339,2024,2,Two-Wheeler,Yes,Tier-1,Male,45.4,43.97,3.1,No,No,0-3 Years,Low,Excellent,Low
+V0340,2014,12,Two-Wheeler,No,Tier-2,Male,36.4,33.32,8.5,No,Yes,10+ Years,Moderate,Good,Medium
+V0341,2017,9,Two-Wheeler,No,Tier-1,Male,46.98,42.2,10.2,Yes,No,7-10 Years,High,Average,High
+V0342,2023,3,Car,Yes,Tier-3+/Rural,Male,14.83,14.21,4.2,No,No,0-3 Years,Low,Excellent,Low
+V0343,2016,10,Two-Wheeler,No,Tier-1,Female,40.68,33.91,16.6,Yes,Yes,7-10 Years,Very High,Poor,High
+V0344,2019,7,Two-Wheeler,No,Tier-1,Male,44.56,39.01,12.4,Yes,No,7-10 Years,High,Average,High
+V0345,2019,7,Car,No,Tier-2,Male,16.09,13.89,13.7,Yes,No,7-10 Years,High,Average,High
+V0346,2017,9,Two-Wheeler,No,Tier-2,Male,40.07,35.85,10.5,Yes,No,7-10 Years,High,Average,High
+V0347,2022,4,Car,No,Tier-3+/Rural,Female,23.6,20.42,13.5,Yes,No,4-6 Years,High,Average,High
+V0348,2023,3,Two-Wheeler,Yes,Tier-2,Male,36.96,36.39,1.5,No,No,0-3 Years,Low,Excellent,Low
+V0349,2023,3,Two-Wheeler,Yes,Tier-2,Female,63.77,61.38,3.7,No,No,0-3 Years,Low,Excellent,Low
+V0350,2018,8,Car,No,Tier-1,Male,10.94,10.12,7.5,No,No,7-10 Years,Moderate,Good,Medium
+V0351,2020,6,Two-Wheeler,No,Tier-1,Male,47.18,44.26,6.2,No,No,4-6 Years,Moderate,Good,Medium
+V0352,2017,9,Car,No,Tier-1,Male,19.69,16.39,16.8,Yes,No,7-10 Years,Very High,Poor,High
+V0353,2017,9,Two-Wheeler,No,Tier-1,Male,29.17,23.84,18.3,Yes,Yes,7-10 Years,Very High,Poor,High
+V0354,2015,11,Two-Wheeler,No,Tier-1,Male,25.0,20.47,18.1,Yes,No,10+ Years,Very High,Poor,High
+V0355,2025,1,Two-Wheeler,Yes,Tier-2,Male,41.81,40.46,3.2,No,No,0-3 Years,Low,Excellent,Low
+V0356,2024,2,Two-Wheeler,Yes,Tier-1,Female,33.97,32.91,3.1,No,No,0-3 Years,Low,Excellent,Low
+V0357,2022,4,Car,No,Tier-2,Female,10.01,8.95,10.6,Yes,No,4-6 Years,High,Average,High
+V0358,2020,6,Car,No,Tier-2,Female,20.56,18.52,9.9,No,No,4-6 Years,Moderate,Good,Medium
+V0359,2020,6,Car,No,Tier-2,Male,8.0,7.15,10.6,Yes,No,4-6 Years,High,Average,High
+V0360,2020,6,Car,No,Tier-2,Female,18.81,17.01,9.6,No,No,4-6 Years,Moderate,Good,Medium
+V0361,2020,6,Car,No,Tier-1,Female,15.97,14.13,11.5,Yes,No,4-6 Years,High,Average,High
+V0362,2019,7,Car,No,Tier-1,Male,8.95,8.58,4.1,No,No,7-10 Years,Low,Excellent,Low
+V0363,2015,11,Car,No,Tier-2,Male,17.34,15.01,13.4,Yes,No,10+ Years,High,Average,High
+V0364,2015,11,Car,No,Tier-2,Female,19.45,17.94,7.8,No,No,10+ Years,Moderate,Good,Medium
+V0365,2025,1,Two-Wheeler,Yes,Tier-1,Male,56.07,54.23,3.3,No,No,0-3 Years,Low,Excellent,Low
+V0366,2020,6,Car,No,Tier-1,Male,17.75,15.28,13.9,Yes,No,4-6 Years,High,Average,High
+V0367,2025,1,Two-Wheeler,Yes,Tier-2,Female,59.19,57.7,2.5,No,No,0-3 Years,Low,Excellent,Low
+V0368,2015,11,Car,No,Tier-2,Male,10.42,8.9,14.6,Yes,Yes,10+ Years,High,Average,High
+V0369,2020,6,Car,No,Tier-1,Male,18.08,16.04,11.3,Yes,No,4-6 Years,High,Average,High
+V0370,2016,10,Car,No,Tier-1,Male,21.25,20.25,4.7,No,No,7-10 Years,Low,Excellent,Low
+V0371,2017,9,Car,No,Tier-3+/Rural,Male,19.39,17.13,11.7,Yes,No,7-10 Years,High,Average,High
+V0372,2012,14,Car,No,Tier-1,Female,10.04,8.47,15.6,Yes,Yes,10+ Years,Very High,Poor,High
+V0373,2014,12,Car,No,Tier-3+/Rural,Male,11.46,11.34,1.0,No,Yes,10+ Years,Low,Excellent,Low
+V0374,2024,2,Car,Yes,Tier-1,Male,13.46,13.19,2.0,No,No,0-3 Years,Low,Excellent,Low
+V0375,2018,8,Car,No,Tier-2,Female,11.22,9.84,12.3,Yes,No,7-10 Years,High,Average,High
+V0376,2021,5,Two-Wheeler,No,Tier-1,Male,55.18,48.55,12.0,Yes,No,4-6 Years,High,Average,High
+V0377,2019,7,Car,No,Tier-1,Female,17.18,15.44,10.1,Yes,No,7-10 Years,High,Average,High
+V0378,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,60.1,53.1,11.6,Yes,Yes,7-10 Years,High,Average,High
+V0379,2020,6,Car,No,Tier-1,Male,18.33,16.56,9.6,No,No,4-6 Years,Moderate,Good,Medium
+V0380,2016,10,Two-Wheeler,No,Tier-3+/Rural,Male,34.66,28.94,16.5,Yes,Yes,7-10 Years,Very High,Poor,High
+V0381,2026,0,Two-Wheeler,Yes,Tier-1,Male,41.64,40.53,2.7,No,No,,Low,Excellent,Low
+V0382,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Female,45.09,43.69,3.1,No,No,0-3 Years,Low,Excellent,Low
+V0383,2022,4,Two-Wheeler,No,Tier-3+/Rural,Female,36.94,34.32,7.1,No,No,4-6 Years,Moderate,Good,Medium
+V0384,2019,7,Car,No,Tier-2,Female,15.0,13.08,12.8,Yes,No,7-10 Years,High,Average,High
+V0385,2015,11,Car,No,Tier-1,Male,16.02,12.68,20.8,Yes,No,10+ Years,Very High,Poor,High
+V0386,2024,2,Car,Yes,Tier-2,Female,16.51,15.78,4.4,No,No,0-3 Years,Low,Excellent,Low
+V0387,2018,8,Two-Wheeler,No,Tier-2,Male,44.91,41.42,7.8,No,No,7-10 Years,Moderate,Good,Medium
+V0388,2012,14,Two-Wheeler,No,Tier-3+/Rural,Female,34.64,31.28,9.7,No,Yes,10+ Years,Moderate,Good,Medium
+V0389,2018,8,Car,No,Tier-1,Male,15.21,13.26,12.8,Yes,Yes,7-10 Years,High,Average,High
+V0390,2023,3,Two-Wheeler,Yes,Tier-1,Female,45.61,43.99,3.5,No,Yes,0-3 Years,Low,Excellent,Low
+V0391,2021,5,Car,No,Tier-1,Male,19.01,17.11,10.0,No,No,4-6 Years,Moderate,Average,High
+V0392,2022,4,Two-Wheeler,No,Tier-2,Male,48.85,45.38,7.1,No,No,4-6 Years,Moderate,Good,Medium
+V0393,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Female,40.31,38.93,3.4,No,No,0-3 Years,Low,Excellent,Low
+V0394,2016,10,Car,No,Tier-1,Male,15.44,14.03,9.1,No,No,7-10 Years,Moderate,Good,Medium
+V0395,2024,2,Two-Wheeler,Yes,Tier-2,Male,33.46,32.24,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0396,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,53.7,46.64,13.1,Yes,No,7-10 Years,High,Average,High
+V0397,2021,5,Car,No,Tier-1,Male,14.33,12.34,13.9,Yes,No,4-6 Years,High,Average,High
+V0398,2010,16,Car,No,Tier-1,Male,17.16,13.23,22.9,Yes,Yes,10+ Years,Very High,Poor,High
+V0399,2026,0,Car,Yes,Tier-2,Male,16.08,15.82,1.6,No,No,,Low,Excellent,Low
+V0400,2017,9,Two-Wheeler,No,Tier-2,Male,43.91,37.37,14.9,Yes,No,7-10 Years,High,Average,High
+V0401,2013,13,Car,No,Tier-1,Male,15.02,11.47,23.6,Yes,No,10+ Years,Very High,Poor,High
+V0402,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,51.08,47.81,6.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V0403,2015,11,Two-Wheeler,No,Tier-2,Female,37.99,32.78,13.7,Yes,No,10+ Years,High,Average,High
+V0404,2015,11,Car,No,Tier-3+/Rural,Male,17.15,13.66,20.4,Yes,No,10+ Years,Very High,Poor,High
+V0405,2021,5,Car,No,Tier-3+/Rural,Female,16.69,14.88,10.9,Yes,No,4-6 Years,High,Average,High
+V0406,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,45.97,38.41,16.4,Yes,No,7-10 Years,Very High,Poor,High
+V0407,2024,2,Two-Wheeler,Yes,Tier-2,Female,31.35,30.64,2.3,No,No,0-3 Years,Low,Excellent,Low
+V0408,2018,8,Car,No,Tier-1,Male,21.69,20.38,6.0,No,No,7-10 Years,Moderate,Good,Medium
+V0409,2022,4,Car,No,Tier-2,Male,14.86,12.98,12.7,Yes,No,4-6 Years,High,Average,High
+V0410,2019,7,Car,No,Tier-1,Female,13.37,12.65,5.4,No,No,7-10 Years,Moderate,Good,Medium
+V0411,2021,5,Two-Wheeler,No,Tier-2,Female,43.2,39.57,8.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0412,2021,5,Car,No,Tier-1,Male,10.8,9.85,8.8,No,Yes,4-6 Years,Moderate,Good,Medium
+V0413,2020,6,Two-Wheeler,No,Tier-2,Male,43.99,38.67,12.1,Yes,Yes,4-6 Years,High,Average,High
+V0414,2025,1,Car,Yes,Tier-1,Male,20.11,19.39,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0415,2018,8,Two-Wheeler,No,Tier-1,Male,44.71,40.07,10.4,Yes,No,7-10 Years,High,Average,High
+V0416,2016,10,Car,No,Tier-1,Male,13.31,11.69,12.2,Yes,Yes,7-10 Years,High,Average,High
+V0417,2021,5,Car,No,Tier-2,Male,21.43,18.72,12.6,Yes,No,4-6 Years,High,Average,High
+V0418,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Male,42.0,39.05,7.0,No,No,0-3 Years,Moderate,Good,Medium
+V0419,2012,14,Two-Wheeler,No,Tier-1,Male,33.95,28.14,17.1,Yes,No,10+ Years,Very High,Poor,High
+V0420,2019,7,Car,No,Tier-3+/Rural,Male,20.31,18.42,9.3,No,Yes,7-10 Years,Moderate,Good,Medium
+V0421,2024,2,Car,Yes,Tier-3+/Rural,Male,17.98,17.67,1.7,No,No,0-3 Years,Low,Excellent,Low
+V0422,2022,4,Car,No,Tier-1,Female,22.6,21.0,7.1,No,No,4-6 Years,Moderate,Good,Medium
+V0423,2026,0,Car,Yes,Tier-2,Male,16.75,16.28,2.8,No,No,,Low,Excellent,Low
+V0424,2020,6,Car,No,Tier-1,Female,14.81,13.71,7.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0425,2021,5,Two-Wheeler,No,Tier-1,Male,36.73,33.44,9.0,No,No,4-6 Years,Moderate,Good,Medium
+V0426,2018,8,Car,No,Tier-2,Male,10.46,8.96,14.3,Yes,Yes,7-10 Years,High,Average,High
+V0427,2025,1,Two-Wheeler,Yes,Tier-1,Female,36.47,34.92,4.2,No,No,0-3 Years,Low,Excellent,Low
+V0428,2018,8,Car,No,Tier-3+/Rural,Male,19.43,17.78,8.5,No,No,7-10 Years,Moderate,Good,Medium
+V0429,2022,4,Car,No,Tier-3+/Rural,Male,17.8,16.84,5.4,No,No,4-6 Years,Moderate,Good,Medium
+V0430,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,48.73,42.39,13.0,Yes,No,7-10 Years,High,Average,High
+V0431,2020,6,Car,No,Tier-2,Male,13.02,11.86,8.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V0432,2022,4,Two-Wheeler,No,Tier-2,Male,51.08,49.12,3.8,No,No,4-6 Years,Low,Excellent,Low
+V0433,2020,6,Car,No,Tier-3+/Rural,Male,19.04,16.92,11.1,Yes,No,4-6 Years,High,Average,High
+V0434,2024,2,Two-Wheeler,Yes,Tier-1,Male,45.31,43.49,4.0,No,No,0-3 Years,Low,Excellent,Low
+V0435,2019,7,Two-Wheeler,No,Tier-1,Male,45.42,44.64,1.7,No,No,7-10 Years,Low,Excellent,Low
+V0436,2021,5,Two-Wheeler,No,Tier-2,Male,63.62,59.47,6.5,No,Yes,4-6 Years,Moderate,Good,Medium
+V0437,2018,8,Car,No,Tier-1,Male,18.6,16.99,8.7,No,No,7-10 Years,Moderate,Good,Medium
+V0438,2019,7,Car,No,Tier-1,Male,8.0,7.1,11.2,Yes,No,7-10 Years,High,Average,High
+V0439,2019,7,Car,No,Tier-1,Male,17.15,15.87,7.5,No,Yes,7-10 Years,Moderate,Good,Medium
+V0440,2015,11,Car,No,Tier-2,Male,23.71,21.28,10.3,Yes,No,10+ Years,High,Average,High
+V0441,2014,12,Car,No,Tier-1,Male,11.47,9.49,17.3,Yes,Yes,10+ Years,Very High,Poor,High
+V0442,2021,5,Car,No,Tier-1,Male,15.28,14.12,7.6,No,No,4-6 Years,Moderate,Good,Medium
+V0443,2021,5,Car,No,Tier-1,Male,15.98,14.28,10.6,Yes,No,4-6 Years,High,Average,High
+V0444,2021,5,Car,No,Tier-1,Male,14.61,13.78,5.7,No,Yes,4-6 Years,Moderate,Good,Medium
+V0445,2011,15,Car,No,Tier-3+/Rural,Male,19.11,17.6,7.9,No,No,10+ Years,Moderate,Good,Medium
+V0446,2018,8,Car,No,Tier-1,Female,17.42,15.46,11.3,Yes,Yes,7-10 Years,High,Average,High
+V0447,2016,10,Car,No,Tier-2,Female,16.46,13.97,15.1,Yes,No,7-10 Years,Very High,Poor,High
+V0448,2022,4,Two-Wheeler,No,Tier-2,Male,33.62,29.66,11.8,Yes,No,4-6 Years,High,Average,High
+V0449,2023,3,Car,Yes,Tier-1,Male,16.05,15.65,2.5,No,No,0-3 Years,Low,Excellent,Low
+V0450,2017,9,Car,No,Tier-3+/Rural,Male,24.0,21.5,10.4,Yes,No,7-10 Years,High,Average,High
+V0451,2021,5,Car,No,Tier-2,Female,16.45,14.3,13.1,Yes,No,4-6 Years,High,Average,High
+V0452,2015,11,Two-Wheeler,No,Tier-2,Female,37.16,34.51,7.1,No,No,10+ Years,Moderate,Good,Medium
+V0453,2017,9,Car,No,Tier-1,Male,10.87,8.73,19.6,Yes,No,7-10 Years,Very High,Poor,High
+V0454,2015,11,Two-Wheeler,No,Tier-1,Male,43.16,34.55,19.9,Yes,Yes,10+ Years,Very High,Poor,High
+V0455,2017,9,Two-Wheeler,No,Tier-3+/Rural,Male,38.94,31.98,17.9,Yes,No,7-10 Years,Very High,Poor,High
+V0456,2021,5,Car,No,Tier-3+/Rural,Female,11.99,11.16,6.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V0457,2024,2,Two-Wheeler,Yes,Tier-3+/Rural,Female,33.79,33.05,2.2,No,No,0-3 Years,Low,Excellent,Low
+V0458,2016,10,Two-Wheeler,No,Tier-3+/Rural,Male,51.5,44.78,13.1,Yes,No,7-10 Years,High,Average,High
+V0459,2020,6,Car,No,Tier-1,Male,20.11,19.08,5.1,No,No,4-6 Years,Moderate,Good,Medium
+V0460,2022,4,Car,No,Tier-3+/Rural,Male,16.13,15.14,6.1,No,No,4-6 Years,Moderate,Good,Medium
+V0461,2025,1,Two-Wheeler,Yes,Tier-1,Male,56.53,54.47,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0462,2021,5,Two-Wheeler,No,Tier-3+/Rural,Female,41.5,36.95,10.9,Yes,No,4-6 Years,High,Average,High
+V0463,2017,9,Car,No,Tier-1,Male,17.36,15.75,9.3,No,No,7-10 Years,Moderate,Good,Medium
+V0464,2021,5,Car,No,Tier-1,Male,17.98,16.0,11.0,Yes,No,4-6 Years,High,Average,High
+V0465,2018,8,Two-Wheeler,No,Tier-2,Male,43.46,38.96,10.4,Yes,No,7-10 Years,High,Average,High
+V0466,2026,0,Car,Yes,Tier-3+/Rural,Male,19.4,18.53,4.5,No,No,,Low,Excellent,Low
+V0467,2019,7,Two-Wheeler,No,Tier-2,Female,38.35,34.25,10.7,Yes,No,7-10 Years,High,Average,High
+V0468,2021,5,Car,No,Tier-1,Male,19.4,17.04,12.2,Yes,Yes,4-6 Years,High,Average,High
+V0469,2011,15,Two-Wheeler,No,Tier-1,Female,40.51,33.97,16.1,Yes,No,10+ Years,Very High,Poor,High
+V0470,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,47.88,42.16,11.9,Yes,Yes,7-10 Years,High,Average,High
+V0471,2024,2,Two-Wheeler,Yes,Tier-1,Male,46.09,45.3,1.7,No,No,0-3 Years,Low,Excellent,Low
+V0472,2021,5,Two-Wheeler,No,Tier-1,Male,54.6,49.88,8.6,No,Yes,4-6 Years,Moderate,Good,Medium
+V0473,2019,7,Two-Wheeler,No,Tier-2,Male,60.64,55.26,8.9,No,No,7-10 Years,Moderate,Good,Medium
+V0474,2025,1,Two-Wheeler,Yes,Tier-1,Male,51.07,49.67,2.8,No,No,0-3 Years,Low,Excellent,Low
+V0475,2023,3,Two-Wheeler,Yes,Tier-2,Male,56.06,54.13,3.4,No,No,0-3 Years,Low,Excellent,Low
+V0476,2018,8,Car,No,Tier-1,Male,15.61,13.91,10.9,Yes,No,7-10 Years,High,Average,High
+V0477,2020,6,Two-Wheeler,No,Tier-3+/Rural,Male,58.68,52.71,10.2,Yes,No,4-6 Years,High,Average,High
+V0478,2020,6,Car,No,Tier-3+/Rural,Male,16.97,15.54,8.5,No,Yes,4-6 Years,Moderate,Good,Medium
+V0479,2021,5,Two-Wheeler,No,Tier-3+/Rural,Male,52.61,49.04,6.8,No,Yes,4-6 Years,Moderate,Good,Medium
+V0480,2018,8,Two-Wheeler,No,Tier-2,Female,50.65,44.43,12.3,Yes,No,7-10 Years,High,Average,High
+V0481,2017,9,Car,No,Tier-1,Female,13.38,11.3,15.6,Yes,No,7-10 Years,Very High,Poor,High
+V0482,2024,2,Car,Yes,Tier-2,Male,16.72,16.38,2.0,No,No,0-3 Years,Low,Excellent,Low
+V0483,2024,2,Car,Yes,Tier-3+/Rural,Female,13.46,13.08,2.8,No,No,0-3 Years,Low,Excellent,Low
+V0484,2023,3,Two-Wheeler,Yes,Tier-2,Female,49.97,49.34,1.3,No,No,0-3 Years,Low,Excellent,Low
+V0485,2026,0,Car,Yes,Tier-2,Female,16.97,16.45,3.0,No,No,,Low,Excellent,Low
+V0486,2022,4,Car,No,Tier-2,Male,8.0,7.33,8.4,No,No,4-6 Years,Moderate,Good,Medium
+V0487,2022,4,Two-Wheeler,No,Tier-2,Male,26.16,24.26,7.3,No,Yes,4-6 Years,Moderate,Good,Medium
+V0488,2022,4,Two-Wheeler,No,Tier-2,Male,58.78,50.7,13.8,Yes,No,4-6 Years,High,Average,High
+V0489,2020,6,Car,No,Tier-1,Female,14.21,13.43,5.5,No,No,4-6 Years,Moderate,Good,Medium
+V0490,2019,7,Car,No,Tier-2,Female,21.78,19.36,11.1,Yes,No,7-10 Years,High,Average,High
+V0491,2017,9,Two-Wheeler,No,Tier-2,Male,56.66,43.15,23.8,Yes,Yes,7-10 Years,Very High,Poor,High
+V0492,2021,5,Two-Wheeler,No,Tier-1,Male,47.4,41.6,12.2,Yes,No,4-6 Years,High,Average,High
+V0493,2017,9,Two-Wheeler,No,Tier-3+/Rural,Female,56.55,48.72,13.9,Yes,Yes,7-10 Years,High,Average,High
+V0494,2017,9,Car,No,Tier-2,Female,20.96,19.09,8.9,No,No,7-10 Years,Moderate,Good,Medium
+V0495,2021,5,Car,No,Tier-1,Male,15.69,14.91,4.9,No,Yes,4-6 Years,Low,Excellent,Low
+V0496,2019,7,Car,No,Tier-3+/Rural,Male,16.45,15.17,7.8,No,Yes,7-10 Years,Moderate,Good,Medium
+V0497,2016,10,Two-Wheeler,No,Tier-2,Male,46.67,41.58,10.9,Yes,No,7-10 Years,High,Average,High
+V0498,2023,3,Car,Yes,Tier-2,Male,17.76,17.35,2.3,No,Yes,0-3 Years,Low,Excellent,Low
+V0499,2023,3,Car,Yes,Tier-1,Male,15.84,15.41,2.7,No,No,0-3 Years,Low,Excellent,Low
+V0500,2016,10,Two-Wheeler,No,Tier-3+/Rural,Female,42.69,36.91,13.5,Yes,No,7-10 Years,High,Average,High
+V0501,2010,16,Two-Wheeler,No,Tier-1,Female,56.55,44.3,21.7,Yes,No,10+ Years,Very High,Poor,High
+V0502,2018,8,Two-Wheeler,No,Tier-2,Male,30.06,28.47,5.3,No,No,7-10 Years,Moderate,Good,Medium
+V0503,2023,3,Car,Yes,Tier-1,Male,16.35,15.97,2.3,No,No,0-3 Years,Low,Excellent,Low
+V0504,2023,3,Car,Yes,Tier-2,Male,16.51,16.04,2.8,No,No,0-3 Years,Low,Excellent,Low
+V0505,2015,11,Car,No,Tier-2,Male,19.93,17.32,13.1,Yes,No,10+ Years,High,Average,High
+V0506,2022,4,Car,No,Tier-2,Male,14.2,12.14,14.5,Yes,Yes,4-6 Years,High,Average,High
+V0507,2014,12,Car,No,Tier-2,Male,15.17,12.88,15.0,Yes,No,10+ Years,High,Poor,High
+V0508,2019,7,Car,No,Tier-3+/Rural,Male,11.39,10.91,4.2,No,Yes,7-10 Years,Low,Excellent,Low
+V0509,2026,0,Two-Wheeler,Yes,Tier-2,Male,41.42,40.01,3.4,No,No,,Low,Excellent,Low
+V0510,2016,10,Two-Wheeler,No,Tier-1,Male,35.22,29.43,16.5,Yes,No,7-10 Years,Very High,Poor,High
+V0511,2015,11,Two-Wheeler,No,Tier-3+/Rural,Female,36.3,31.42,13.4,Yes,No,10+ Years,High,Average,High
+V0512,2019,7,Car,No,Tier-2,Male,21.31,20.17,5.4,No,No,7-10 Years,Moderate,Good,Medium
+V0513,2021,5,Car,No,Tier-3+/Rural,Male,17.61,15.09,14.3,Yes,Yes,4-6 Years,High,Average,High
+V0514,2025,1,Car,Yes,Tier-3+/Rural,Female,13.26,13.01,1.9,No,No,0-3 Years,Low,Excellent,Low
+V0515,2026,0,Car,Yes,Tier-3+/Rural,Male,13.82,13.31,3.7,No,No,,Low,Excellent,Low
+V0516,2013,13,Car,No,Tier-2,Male,20.12,17.13,14.9,Yes,No,10+ Years,High,Average,High
+V0517,2015,11,Car,No,Tier-2,Male,19.38,16.14,16.7,Yes,No,10+ Years,Very High,Poor,High
+V0518,2022,4,Two-Wheeler,No,Tier-1,Male,47.69,40.96,14.1,Yes,Yes,4-6 Years,High,Average,High
+V0519,2017,9,Car,No,Tier-2,Male,14.67,12.25,16.5,Yes,No,7-10 Years,Very High,Poor,High
+V0520,2024,2,Two-Wheeler,Yes,Tier-2,Male,45.27,44.17,2.4,No,No,0-3 Years,Low,Excellent,Low
+V0521,2021,5,Car,No,Tier-2,Male,13.02,11.42,12.3,Yes,Yes,4-6 Years,High,Average,High
+V0522,2014,12,Car,No,Tier-3+/Rural,Male,17.18,15.26,11.2,Yes,No,10+ Years,High,Average,High
+V0523,2023,3,Car,Yes,Tier-1,Male,22.82,22.1,3.2,No,No,0-3 Years,Low,Excellent,Low
+V0524,2016,10,Car,No,Tier-1,Male,16.62,15.26,8.2,No,No,7-10 Years,Moderate,Good,Medium
+V0525,2019,7,Car,No,Tier-2,Male,13.67,12.87,5.9,No,No,7-10 Years,Moderate,Good,Medium
+V0526,2020,6,Two-Wheeler,No,Tier-1,Male,48.77,44.3,9.2,No,No,4-6 Years,Moderate,Good,Medium
+V0527,2020,6,Car,No,Tier-1,Female,14.59,13.12,10.1,Yes,No,4-6 Years,High,Average,High
+V0528,2021,5,Car,No,Tier-1,Male,11.82,11.36,3.9,No,No,4-6 Years,Low,Excellent,Low
+V0529,2021,5,Two-Wheeler,No,Tier-3+/Rural,Male,39.25,35.13,10.5,Yes,No,4-6 Years,High,Average,High
+V0530,2026,0,Car,Yes,Tier-2,Male,19.35,18.93,2.2,No,No,,Low,Excellent,Low
+V0531,2026,0,Two-Wheeler,Yes,Tier-1,Male,38.91,37.25,4.3,No,Yes,,Low,Excellent,Low
+V0532,2020,6,Car,No,Tier-1,Female,14.87,13.69,7.9,No,No,4-6 Years,Moderate,Good,Medium
+V0533,2014,12,Two-Wheeler,No,Tier-2,Male,32.16,29.28,8.9,No,Yes,10+ Years,Moderate,Good,Medium
+V0534,2022,4,Car,No,Tier-1,Male,15.55,14.12,9.2,No,Yes,4-6 Years,Moderate,Good,Medium
+V0535,2026,0,Car,Yes,Tier-2,Female,14.31,14.01,2.1,No,No,,Low,Excellent,Low
+V0536,2018,8,Two-Wheeler,No,Tier-3+/Rural,Female,43.59,38.01,12.8,Yes,No,7-10 Years,High,Average,High
+V0537,2019,7,Two-Wheeler,No,Tier-1,Male,33.36,30.36,9.0,No,Yes,7-10 Years,Moderate,Good,Medium
+V0538,2019,7,Car,No,Tier-2,Male,17.4,15.91,8.5,No,No,7-10 Years,Moderate,Good,Medium
+V0539,2012,14,Two-Wheeler,No,Tier-1,Male,41.79,34.83,16.7,Yes,No,10+ Years,Very High,Poor,High
+V0540,2021,5,Car,No,Tier-1,Male,18.65,17.53,6.0,No,No,4-6 Years,Moderate,Good,Medium
+V0541,2018,8,Car,No,Tier-3+/Rural,Male,18.31,17.37,5.1,No,No,7-10 Years,Moderate,Good,Medium
+V0542,2022,4,Car,No,Tier-2,Male,14.76,13.25,10.2,Yes,No,4-6 Years,High,Average,High
+V0543,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Female,56.82,55.74,1.9,No,No,0-3 Years,Low,Excellent,Low
+V0544,2023,3,Car,Yes,Tier-1,Male,15.19,14.9,1.9,No,No,0-3 Years,Low,Excellent,Low
+V0545,2019,7,Two-Wheeler,No,Tier-1,Male,38.54,34.11,11.5,Yes,No,7-10 Years,High,Average,High
+V0546,2018,8,Car,No,Tier-2,Male,17.03,15.22,10.6,Yes,No,7-10 Years,High,Average,High
+V0547,2022,4,Two-Wheeler,No,Tier-2,Male,45.99,43.58,5.2,No,No,4-6 Years,Moderate,Good,Medium
+V0548,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Male,54.72,53.42,2.4,No,No,0-3 Years,Low,Excellent,Low
+V0549,2020,6,Car,No,Tier-1,Female,16.44,15.4,6.3,No,Yes,4-6 Years,Moderate,Good,Medium
+V0550,2024,2,Car,Yes,Tier-3+/Rural,Male,15.39,14.65,4.8,No,No,0-3 Years,Low,Excellent,Low
+V0551,2015,11,Car,No,Tier-3+/Rural,Male,10.33,8.46,18.1,Yes,No,10+ Years,Very High,Poor,High
+V0552,2024,2,Two-Wheeler,Yes,Tier-2,Male,56.93,55.46,2.6,No,Yes,0-3 Years,Low,Excellent,Low
+V0553,2014,12,Car,No,Tier-1,Male,18.9,15.76,16.6,Yes,No,10+ Years,Very High,Poor,High
+V0554,2015,11,Car,No,Tier-2,Male,23.59,21.72,7.9,No,No,10+ Years,Moderate,Good,Medium
+V0555,2020,6,Car,No,Tier-1,Female,14.83,13.79,7.0,No,No,4-6 Years,Moderate,Good,Medium
+V0556,2013,13,Two-Wheeler,No,Tier-3+/Rural,Male,49.05,41.95,14.5,Yes,Yes,10+ Years,High,Average,High
+V0557,2012,14,Car,No,Tier-2,Male,12.67,10.64,16.0,Yes,No,10+ Years,Very High,Poor,High
+V0558,2010,16,Car,No,Tier-3+/Rural,Female,16.63,13.56,18.5,Yes,Yes,10+ Years,Very High,Poor,High
+V0559,2019,7,Two-Wheeler,No,Tier-2,Male,45.63,41.18,9.7,No,No,7-10 Years,Moderate,Good,Medium
+V0560,2022,4,Car,No,Tier-2,Female,13.57,12.31,9.2,No,Yes,4-6 Years,Moderate,Good,Medium
+V0561,2012,14,Two-Wheeler,No,Tier-2,Male,41.32,35.84,13.3,Yes,No,10+ Years,High,Average,High
+V0562,2021,5,Car,No,Tier-2,Male,10.06,9.25,8.1,No,No,4-6 Years,Moderate,Good,Medium
+V0563,2023,3,Car,Yes,Tier-3+/Rural,Female,18.78,18.3,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0564,2016,10,Two-Wheeler,No,Tier-1,Male,38.44,32.66,15.0,Yes,No,7-10 Years,High,Poor,High
+V0565,2015,11,Two-Wheeler,No,Tier-3+/Rural,Male,53.79,45.26,15.8,Yes,Yes,10+ Years,Very High,Poor,High
+V0566,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Male,34.66,33.55,3.2,No,No,0-3 Years,Low,Excellent,Low
+V0567,2023,3,Car,Yes,Tier-3+/Rural,Male,14.25,13.99,1.8,No,No,0-3 Years,Low,Excellent,Low
+V0568,2020,6,Car,No,Tier-2,Male,15.16,14.25,6.0,No,No,4-6 Years,Moderate,Good,Medium
+V0569,2023,3,Car,Yes,Tier-3+/Rural,Male,15.97,15.42,3.4,No,No,0-3 Years,Low,Excellent,Low
+V0570,2014,12,Car,No,Tier-1,Female,17.44,13.84,20.6,Yes,No,10+ Years,Very High,Poor,High
+V0571,2019,7,Car,No,Tier-2,Male,20.32,18.4,9.5,No,No,7-10 Years,Moderate,Good,Medium
+V0572,2022,4,Car,No,Tier-1,Male,18.2,16.79,7.8,No,No,4-6 Years,Moderate,Good,Medium
+V0573,2017,9,Car,No,Tier-1,Male,18.89,16.05,15.0,Yes,No,7-10 Years,High,Poor,High
+V0574,2022,4,Car,No,Tier-1,Male,20.34,19.2,5.6,No,Yes,4-6 Years,Moderate,Good,Medium
+V0575,2020,6,Car,No,Tier-1,Male,17.71,15.42,12.9,Yes,No,4-6 Years,High,Average,High
+V0576,2022,4,Car,No,Tier-1,Male,15.89,14.37,9.6,No,No,4-6 Years,Moderate,Good,Medium
+V0577,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,49.15,45.72,7.0,No,No,7-10 Years,Moderate,Good,Medium
+V0578,2018,8,Two-Wheeler,No,Tier-1,Male,59.09,54.06,8.5,No,No,7-10 Years,Moderate,Good,Medium
+V0579,2016,10,Car,No,Tier-2,Male,17.95,15.86,11.6,Yes,Yes,7-10 Years,High,Average,High
+V0580,2016,10,Two-Wheeler,No,Tier-1,Male,60.72,48.63,19.9,Yes,No,7-10 Years,Very High,Poor,High
+V0581,2022,4,Two-Wheeler,No,Tier-2,Male,52.21,47.83,8.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0582,2014,12,Car,No,Tier-3+/Rural,Female,15.18,12.94,14.7,Yes,No,10+ Years,High,Average,High
+V0583,2014,12,Car,No,Tier-1,Female,18.34,15.3,16.6,Yes,No,10+ Years,Very High,Poor,High
+V0584,2016,10,Car,No,Tier-2,Male,15.94,14.24,10.7,Yes,No,7-10 Years,High,Average,High
+V0585,2016,10,Car,No,Tier-3+/Rural,Female,19.41,16.52,14.9,Yes,No,7-10 Years,High,Average,High
+V0586,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Female,45.21,43.73,3.3,No,No,0-3 Years,Low,Excellent,Low
+V0587,2019,7,Two-Wheeler,No,Tier-1,Male,53.49,51.17,4.3,No,No,7-10 Years,Low,Excellent,Low
+V0588,2026,0,Car,Yes,Tier-2,Female,19.62,18.98,3.3,No,No,,Low,Excellent,Low
+V0589,2015,11,Two-Wheeler,No,Tier-2,Male,50.01,43.11,13.8,Yes,No,10+ Years,High,Average,High
+V0590,2021,5,Car,No,Tier-1,Male,17.45,15.81,9.4,No,No,4-6 Years,Moderate,Good,Medium
+V0591,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,57.63,52.38,9.1,No,No,7-10 Years,Moderate,Good,Medium
+V0592,2019,7,Two-Wheeler,No,Tier-1,Male,48.51,43.77,9.8,No,Yes,7-10 Years,Moderate,Good,Medium
+V0593,2024,2,Car,Yes,Tier-3+/Rural,Male,15.14,14.48,4.3,No,No,0-3 Years,Low,Excellent,Low
+V0594,2026,0,Car,Yes,Tier-1,Female,19.97,19.61,1.8,No,No,,Low,Excellent,Low
+V0595,2023,3,Two-Wheeler,Yes,Tier-1,Male,44.32,43.14,2.7,No,No,0-3 Years,Low,Excellent,Low
+V0596,2016,10,Two-Wheeler,No,Tier-3+/Rural,Male,48.28,40.08,17.0,Yes,No,7-10 Years,Very High,Poor,High
+V0597,2016,10,Car,No,Tier-3+/Rural,Male,16.53,13.86,16.2,Yes,No,7-10 Years,Very High,Poor,High
+V0598,2021,5,Car,No,Tier-3+/Rural,Male,23.34,20.92,10.4,Yes,Yes,4-6 Years,High,Average,High
+V0599,2017,9,Car,No,Tier-3+/Rural,Female,16.53,12.17,26.4,Yes,No,7-10 Years,Very High,Poor,High
+V0600,2022,4,Two-Wheeler,No,Tier-1,Female,45.39,40.47,10.8,Yes,No,4-6 Years,High,Average,High
+V0601,2020,6,Two-Wheeler,No,Tier-1,Male,54.45,47.7,12.4,Yes,Yes,4-6 Years,High,Average,High
+V0602,2020,6,Two-Wheeler,No,Tier-1,Male,26.77,24.61,8.1,No,Yes,4-6 Years,Moderate,Good,Medium
+V0603,2023,3,Two-Wheeler,Yes,Tier-2,Male,49.71,48.72,2.0,No,No,0-3 Years,Low,Excellent,Low
+V0604,2022,4,Two-Wheeler,No,Tier-1,Male,42.33,38.92,8.1,No,No,4-6 Years,Moderate,Good,Medium
+V0605,2011,15,Two-Wheeler,No,Tier-3+/Rural,Female,37.7,31.22,17.2,Yes,Yes,10+ Years,Very High,Poor,High
+V0606,2012,14,Car,No,Tier-1,Female,19.47,16.39,15.8,Yes,Yes,10+ Years,Very High,Poor,High
+V0607,2021,5,Two-Wheeler,No,Tier-1,Male,54.82,49.22,10.2,Yes,No,4-6 Years,High,Average,High
+V0608,2020,6,Car,No,Tier-1,Male,14.91,13.67,8.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0609,2017,9,Car,No,Tier-1,Male,15.85,13.9,12.3,Yes,No,7-10 Years,High,Average,High
+V0610,2019,7,Two-Wheeler,No,Tier-1,Male,52.01,47.61,8.5,No,Yes,7-10 Years,Moderate,Good,Medium
+V0611,2022,4,Two-Wheeler,No,Tier-2,Male,51.94,46.14,11.2,Yes,No,4-6 Years,High,Average,High
+V0612,2023,3,Two-Wheeler,Yes,Tier-1,Male,44.3,42.6,3.8,No,No,0-3 Years,Low,Excellent,Low
+V0613,2020,6,Car,No,Tier-2,Male,17.1,16.08,6.0,No,No,4-6 Years,Moderate,Good,Medium
+V0614,2019,7,Car,No,Tier-3+/Rural,Female,21.92,19.45,11.3,Yes,No,7-10 Years,High,Average,High
+V0615,2017,9,Car,No,Tier-2,Male,18.69,16.62,11.1,Yes,Yes,7-10 Years,High,Average,High
+V0616,2020,6,Car,No,Tier-2,Male,15.3,13.7,10.4,Yes,Yes,4-6 Years,High,Average,High
+V0617,2018,8,Car,No,Tier-1,Male,18.49,16.93,8.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V0618,2020,6,Car,No,Tier-1,Male,21.12,18.23,13.7,Yes,Yes,4-6 Years,High,Average,High
+V0619,2021,5,Car,No,Tier-1,Male,21.99,20.29,7.7,No,No,4-6 Years,Moderate,Good,Medium
+V0620,2013,13,Two-Wheeler,No,Tier-3+/Rural,Male,40.63,34.61,14.8,Yes,Yes,10+ Years,High,Average,High
+V0621,2010,16,Car,No,Tier-2,Female,16.08,12.49,22.3,Yes,Yes,10+ Years,Very High,Poor,High
+V0622,2016,10,Car,No,Tier-1,Male,15.35,13.8,10.1,Yes,Yes,7-10 Years,High,Average,High
+V0623,2024,2,Two-Wheeler,Yes,Tier-1,Male,34.53,33.52,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0624,2021,5,Car,No,Tier-3+/Rural,Female,21.02,19.3,8.2,No,No,4-6 Years,Moderate,Good,Medium
+V0625,2016,10,Two-Wheeler,No,Tier-2,Male,43.63,38.53,11.7,Yes,No,7-10 Years,High,Average,High
+V0626,2024,2,Two-Wheeler,Yes,Tier-2,Male,48.04,46.81,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0627,2019,7,Car,No,Tier-3+/Rural,Male,16.15,14.16,12.3,Yes,No,7-10 Years,High,Average,High
+V0628,2020,6,Two-Wheeler,No,Tier-2,Male,34.36,31.89,7.2,No,No,4-6 Years,Moderate,Good,Medium
+V0629,2025,1,Two-Wheeler,Yes,Tier-2,Female,49.56,47.79,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0630,2013,13,Two-Wheeler,No,Tier-1,Female,53.25,45.04,15.4,Yes,No,10+ Years,Very High,Poor,High
+V0631,2016,10,Two-Wheeler,No,Tier-1,Male,43.51,40.15,7.7,No,Yes,7-10 Years,Moderate,Good,Medium
+V0632,2021,5,Two-Wheeler,No,Tier-3+/Rural,Male,43.9,39.27,10.6,Yes,No,4-6 Years,High,Average,High
+V0633,2016,10,Two-Wheeler,No,Tier-2,Male,48.35,44.65,7.6,No,Yes,7-10 Years,Moderate,Good,Medium
+V0634,2021,5,Car,No,Tier-1,Female,13.4,11.94,10.9,Yes,Yes,4-6 Years,High,Average,High
+V0635,2016,10,Two-Wheeler,No,Tier-2,Male,49.66,43.84,11.7,Yes,No,7-10 Years,High,Average,High
+V0636,2014,12,Two-Wheeler,No,Tier-1,Female,49.49,42.54,14.0,Yes,Yes,10+ Years,High,Average,High
+V0637,2016,10,Two-Wheeler,No,Tier-3+/Rural,Male,37.14,34.11,8.2,No,No,7-10 Years,Moderate,Good,Medium
+V0638,2019,7,Two-Wheeler,No,Tier-1,Male,52.92,47.96,9.4,No,No,7-10 Years,Moderate,Good,Medium
+V0639,2016,10,Car,No,Tier-3+/Rural,Male,17.72,14.5,18.2,Yes,No,7-10 Years,Very High,Poor,High
+V0640,2015,11,Two-Wheeler,No,Tier-2,Male,46.49,41.67,10.4,Yes,Yes,10+ Years,High,Average,High
+V0641,2023,3,Two-Wheeler,Yes,Tier-1,Female,33.05,32.26,2.4,No,No,0-3 Years,Low,Excellent,Low
+V0642,2018,8,Car,No,Tier-1,Male,16.94,15.19,10.4,Yes,No,7-10 Years,High,Average,High
+V0643,2018,8,Car,No,Tier-3+/Rural,Male,16.17,14.49,10.4,Yes,Yes,7-10 Years,High,Average,High
+V0644,2012,14,Car,No,Tier-1,Male,16.41,15.91,3.0,No,Yes,10+ Years,Low,Excellent,Low
+V0645,2018,8,Car,No,Tier-1,Male,17.36,14.74,15.0,Yes,No,7-10 Years,High,Poor,High
+V0646,2017,9,Two-Wheeler,No,Tier-2,Male,33.73,28.2,16.4,Yes,No,7-10 Years,Very High,Poor,High
+V0647,2021,5,Car,No,Tier-1,Male,15.27,13.58,11.1,Yes,No,4-6 Years,High,Average,High
+V0648,2016,10,Car,No,Tier-1,Male,21.12,18.3,13.4,Yes,Yes,7-10 Years,High,Average,High
+V0649,2024,2,Two-Wheeler,Yes,Tier-1,Male,31.83,31.47,1.1,No,No,0-3 Years,Low,Excellent,Low
+V0650,2024,2,Two-Wheeler,Yes,Tier-3+/Rural,Female,47.81,46.05,3.7,No,No,0-3 Years,Low,Excellent,Low
+V0651,2014,12,Two-Wheeler,No,Tier-1,Male,44.55,39.44,11.5,Yes,Yes,10+ Years,High,Average,High
+V0652,2014,12,Two-Wheeler,No,Tier-1,Female,49.13,41.05,16.4,Yes,No,10+ Years,Very High,Poor,High
+V0653,2014,12,Two-Wheeler,No,Tier-1,Female,41.87,36.42,13.0,Yes,Yes,10+ Years,High,Average,High
+V0654,2021,5,Two-Wheeler,No,Tier-1,Male,38.59,34.84,9.7,No,Yes,4-6 Years,Moderate,Good,Medium
+V0655,2014,12,Two-Wheeler,No,Tier-1,Male,38.83,34.75,10.5,Yes,No,10+ Years,High,Average,High
+V0656,2023,3,Car,Yes,Tier-1,Female,16.52,15.88,3.9,No,No,0-3 Years,Low,Excellent,Low
+V0657,2022,4,Two-Wheeler,No,Tier-1,Male,45.15,42.7,5.4,No,No,4-6 Years,Moderate,Good,Medium
+V0658,2023,3,Car,Yes,Tier-1,Male,13.92,13.19,5.2,No,No,0-3 Years,Moderate,Good,Medium
+V0659,2020,6,Car,No,Tier-3+/Rural,Male,15.27,12.87,15.7,Yes,No,4-6 Years,Very High,Poor,High
+V0660,2026,0,Car,Yes,Tier-1,Male,15.94,15.2,4.6,No,No,,Low,Excellent,Low
+V0661,2012,14,Two-Wheeler,No,Tier-1,Male,42.19,33.86,19.7,Yes,No,10+ Years,Very High,Poor,High
+V0662,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,65.0,59.31,8.7,No,No,7-10 Years,Moderate,Good,Medium
+V0663,2018,8,Car,No,Tier-3+/Rural,Male,12.64,11.06,12.5,Yes,No,7-10 Years,High,Average,High
+V0664,2025,1,Two-Wheeler,Yes,Tier-2,Female,40.54,39.36,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0665,2020,6,Car,No,Tier-1,Male,16.74,16.01,4.3,No,No,4-6 Years,Low,Excellent,Low
+V0666,2023,3,Two-Wheeler,Yes,Tier-1,Male,48.37,46.19,4.5,No,Yes,0-3 Years,Low,Excellent,Low
+V0667,2016,10,Two-Wheeler,No,Tier-1,Male,33.96,27.48,19.1,Yes,No,7-10 Years,Very High,Poor,High
+V0668,2026,0,Two-Wheeler,Yes,Tier-1,Male,51.74,50.21,3.0,No,No,,Low,Excellent,Low
+V0669,2020,6,Two-Wheeler,No,Tier-1,Male,37.72,35.71,5.3,No,No,4-6 Years,Moderate,Good,Medium
+V0670,2020,6,Car,No,Tier-2,Male,8.0,7.42,7.2,No,Yes,4-6 Years,Moderate,Good,Medium
+V0671,2025,1,Car,Yes,Tier-1,Male,19.67,19.44,1.2,No,No,0-3 Years,Low,Excellent,Low
+V0672,2019,7,Two-Wheeler,No,Tier-2,Male,41.48,36.57,11.8,Yes,No,7-10 Years,High,Average,High
+V0673,2019,7,Two-Wheeler,No,Tier-1,Female,57.87,55.45,4.2,No,No,7-10 Years,Low,Excellent,Low
+V0674,2021,5,Car,No,Tier-1,Male,13.33,12.02,9.9,No,No,4-6 Years,Moderate,Good,Medium
+V0675,2015,11,Car,No,Tier-3+/Rural,Male,19.15,17.19,10.2,Yes,Yes,10+ Years,High,Average,High
+V0676,2018,8,Car,No,Tier-3+/Rural,Male,24.0,22.87,4.7,No,Yes,7-10 Years,Low,Excellent,Low
+V0677,2016,10,Car,No,Tier-1,Male,9.18,7.8,15.1,Yes,No,7-10 Years,Very High,Poor,High
+V0678,2014,12,Car,No,Tier-2,Male,18.09,15.83,12.5,Yes,Yes,10+ Years,High,Average,High
+V0679,2023,3,Car,Yes,Tier-1,Male,10.58,10.17,3.8,No,No,0-3 Years,Low,Excellent,Low
+V0680,2021,5,Two-Wheeler,No,Tier-1,Male,46.08,43.68,5.2,No,No,4-6 Years,Moderate,Good,Medium
+V0681,2018,8,Car,No,Tier-2,Male,15.38,14.34,6.7,No,No,7-10 Years,Moderate,Good,Medium
+V0682,2019,7,Car,No,Tier-1,Male,16.39,16.09,1.8,No,No,7-10 Years,Low,Excellent,Low
+V0683,2019,7,Car,No,Tier-1,Male,13.26,12.94,2.4,No,No,7-10 Years,Low,Excellent,Low
+V0684,2021,5,Car,No,Tier-2,Male,18.34,15.7,14.4,Yes,No,4-6 Years,High,Average,High
+V0685,2024,2,Two-Wheeler,Yes,Tier-1,Female,46.1,43.75,5.1,No,No,0-3 Years,Moderate,Good,Medium
+V0686,2025,1,Car,Yes,Tier-1,Female,19.72,19.11,3.1,No,Yes,0-3 Years,Low,Excellent,Low
+V0687,2019,7,Two-Wheeler,No,Tier-1,Male,44.28,41.39,6.5,No,No,7-10 Years,Moderate,Good,Medium
+V0688,2018,8,Two-Wheeler,No,Tier-3+/Rural,Female,46.77,42.98,8.1,No,No,7-10 Years,Moderate,Good,Medium
+V0689,2019,7,Car,No,Tier-2,Male,20.78,18.37,11.6,Yes,No,7-10 Years,High,Average,High
+V0690,2020,6,Two-Wheeler,No,Tier-1,Female,47.7,44.14,7.5,No,No,4-6 Years,Moderate,Good,Medium
+V0691,2019,7,Two-Wheeler,No,Tier-1,Male,45.17,40.78,9.7,No,No,7-10 Years,Moderate,Good,Medium
+V0692,2021,5,Car,No,Tier-2,Male,19.66,17.9,9.0,No,Yes,4-6 Years,Moderate,Good,Medium
+V0693,2020,6,Car,No,Tier-1,Male,13.61,12.61,7.3,No,Yes,4-6 Years,Moderate,Good,Medium
+V0694,2018,8,Two-Wheeler,No,Tier-2,Male,46.34,42.9,7.4,No,No,7-10 Years,Moderate,Good,Medium
+V0695,2018,8,Two-Wheeler,No,Tier-2,Female,34.06,30.7,9.9,No,No,7-10 Years,Moderate,Good,Medium
+V0696,2019,7,Car,No,Tier-1,Male,20.58,19.33,6.1,No,No,7-10 Years,Moderate,Good,Medium
+V0697,2014,12,Two-Wheeler,No,Tier-1,Male,43.86,36.83,16.0,Yes,Yes,10+ Years,Very High,Poor,High
+V0698,2015,11,Car,No,Tier-1,Male,16.53,14.57,11.9,Yes,No,10+ Years,High,Average,High
+V0699,2022,4,Two-Wheeler,No,Tier-1,Female,42.26,38.29,9.4,No,No,4-6 Years,Moderate,Good,Medium
+V0700,2019,7,Car,No,Tier-1,Female,15.85,13.76,13.2,Yes,Yes,7-10 Years,High,Average,High
+V0701,2016,10,Car,No,Tier-3+/Rural,Male,19.91,17.28,13.2,Yes,No,7-10 Years,High,Average,High
+V0702,2020,6,Two-Wheeler,No,Tier-1,Male,56.09,49.49,11.8,Yes,No,4-6 Years,High,Average,High
+V0703,2022,4,Two-Wheeler,No,Tier-2,Male,48.56,46.8,3.6,No,No,4-6 Years,Low,Excellent,Low
+V0704,2017,9,Two-Wheeler,No,Tier-2,Female,44.14,38.89,11.9,Yes,No,7-10 Years,High,Average,High
+V0705,2023,3,Car,Yes,Tier-1,Female,14.34,13.9,3.0,No,No,0-3 Years,Low,Excellent,Low
+V0706,2024,2,Car,Yes,Tier-1,Male,11.79,11.21,4.9,No,No,0-3 Years,Low,Excellent,Low
+V0707,2021,5,Two-Wheeler,No,Tier-1,Female,43.48,42.12,3.1,No,No,4-6 Years,Low,Excellent,Low
+V0708,2021,5,Two-Wheeler,No,Tier-2,Male,47.7,43.55,8.7,No,Yes,4-6 Years,Moderate,Good,Medium
+V0709,2012,14,Car,No,Tier-1,Male,15.38,12.22,20.6,Yes,Yes,10+ Years,Very High,Poor,High
+V0710,2025,1,Two-Wheeler,Yes,Tier-2,Male,47.02,45.98,2.2,No,Yes,0-3 Years,Low,Excellent,Low
+V0711,2019,7,Car,No,Tier-3+/Rural,Male,8.56,7.85,8.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V0712,2024,2,Car,Yes,Tier-2,Male,17.7,17.12,3.3,No,No,0-3 Years,Low,Excellent,Low
+V0713,2020,6,Car,No,Tier-3+/Rural,Male,15.52,14.03,9.6,No,Yes,4-6 Years,Moderate,Good,Medium
+V0714,2010,16,Car,No,Tier-2,Female,14.56,10.54,27.6,Yes,Yes,10+ Years,Very High,Poor,High
+V0715,2012,14,Car,No,Tier-3+/Rural,Male,16.54,13.89,16.0,Yes,Yes,10+ Years,Very High,Poor,High
+V0716,2021,5,Two-Wheeler,No,Tier-3+/Rural,Female,40.42,35.17,13.0,Yes,No,4-6 Years,High,Average,High
+V0717,2020,6,Car,No,Tier-2,Female,9.63,8.87,7.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V0718,2011,15,Car,No,Tier-3+/Rural,Male,18.77,16.76,10.7,Yes,No,10+ Years,High,Average,High
+V0719,2022,4,Car,No,Tier-3+/Rural,Female,16.73,15.34,8.3,No,No,4-6 Years,Moderate,Good,Medium
+V0720,2023,3,Car,Yes,Tier-2,Male,15.06,14.78,1.8,No,No,0-3 Years,Low,Excellent,Low
+V0721,2020,6,Car,No,Tier-2,Male,13.1,11.73,10.5,Yes,Yes,4-6 Years,High,Average,High
+V0722,2019,7,Two-Wheeler,No,Tier-2,Male,55.04,50.73,7.8,No,No,7-10 Years,Moderate,Good,Medium
+V0723,2010,16,Car,No,Tier-3+/Rural,Male,16.67,14.12,15.3,Yes,No,10+ Years,Very High,Poor,High
+V0724,2022,4,Two-Wheeler,No,Tier-1,Female,43.49,38.93,10.5,Yes,Yes,4-6 Years,High,Average,High
+V0725,2018,8,Two-Wheeler,No,Tier-3+/Rural,Male,36.9,34.85,5.6,No,No,7-10 Years,Moderate,Good,Medium
+V0726,2024,2,Car,Yes,Tier-3+/Rural,Male,11.85,11.4,3.8,No,No,0-3 Years,Low,Excellent,Low
+V0727,2018,8,Two-Wheeler,No,Tier-3+/Rural,Male,51.77,47.86,7.6,No,No,7-10 Years,Moderate,Good,Medium
+V0728,2020,6,Two-Wheeler,No,Tier-1,Male,50.91,44.56,12.5,Yes,No,4-6 Years,High,Average,High
+V0729,2017,9,Two-Wheeler,No,Tier-2,Female,49.3,43.27,12.2,Yes,No,7-10 Years,High,Average,High
+V0730,2015,11,Two-Wheeler,No,Tier-2,Male,45.59,37.91,16.8,Yes,Yes,10+ Years,Very High,Poor,High
+V0731,2022,4,Two-Wheeler,No,Tier-3+/Rural,Female,40.8,36.91,9.5,No,No,4-6 Years,Moderate,Good,Medium
+V0732,2020,6,Two-Wheeler,No,Tier-3+/Rural,Male,38.48,34.16,11.2,Yes,Yes,4-6 Years,High,Average,High
+V0733,2020,6,Two-Wheeler,No,Tier-2,Female,55.32,50.16,9.3,No,Yes,4-6 Years,Moderate,Good,Medium
+V0734,2025,1,Car,Yes,Tier-2,Male,11.73,11.58,1.3,No,Yes,0-3 Years,Low,Excellent,Low
+V0735,2025,1,Two-Wheeler,Yes,Tier-1,Male,39.45,37.87,4.0,No,No,0-3 Years,Low,Excellent,Low
+V0736,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Male,45.32,44.0,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0737,2016,10,Two-Wheeler,No,Tier-1,Male,42.6,35.12,17.6,Yes,No,7-10 Years,Very High,Poor,High
+V0738,2021,5,Car,No,Tier-2,Female,18.11,16.11,11.1,Yes,No,4-6 Years,High,Average,High
+V0739,2024,2,Car,Yes,Tier-3+/Rural,Male,18.29,17.88,2.2,No,No,0-3 Years,Low,Excellent,Low
+V0740,2018,8,Car,No,Tier-1,Male,16.14,15.13,6.3,No,No,7-10 Years,Moderate,Good,Medium
+V0741,2014,12,Car,No,Tier-1,Female,13.4,11.13,16.9,Yes,Yes,10+ Years,Very High,Poor,High
+V0742,2023,3,Car,Yes,Tier-1,Male,13.06,12.71,2.7,No,Yes,0-3 Years,Low,Excellent,Low
+V0743,2020,6,Car,No,Tier-3+/Rural,Male,19.08,16.82,11.8,Yes,No,4-6 Years,High,Average,High
+V0744,2020,6,Car,No,Tier-2,Female,11.47,10.5,8.5,No,No,4-6 Years,Moderate,Good,Medium
+V0745,2026,0,Car,Yes,Tier-1,Male,19.19,18.42,4.0,No,No,,Low,Excellent,Low
+V0746,2021,5,Car,No,Tier-2,Female,15.5,13.91,10.3,Yes,No,4-6 Years,High,Average,High
+V0747,2019,7,Two-Wheeler,No,Tier-1,Male,50.21,45.25,9.9,No,No,7-10 Years,Moderate,Good,Medium
+V0748,2018,8,Car,No,Tier-3+/Rural,Female,10.88,10.02,7.9,No,Yes,7-10 Years,Moderate,Good,Medium
+V0749,2019,7,Car,No,Tier-1,Male,15.56,14.05,9.7,No,No,7-10 Years,Moderate,Good,Medium
+V0750,2014,12,Car,No,Tier-1,Female,17.84,14.39,19.4,Yes,No,10+ Years,Very High,Poor,High
+V0751,2023,3,Car,Yes,Tier-1,Male,11.99,11.64,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0752,2023,3,Car,Yes,Tier-2,Female,17.5,16.88,3.5,No,Yes,0-3 Years,Low,Excellent,Low
+V0753,2017,9,Two-Wheeler,No,Tier-1,Male,34.9,29.94,14.2,Yes,Yes,7-10 Years,High,Average,High
+V0754,2018,8,Two-Wheeler,No,Tier-2,Female,49.32,44.69,9.4,No,No,7-10 Years,Moderate,Good,Medium
+V0755,2023,3,Car,Yes,Tier-2,Male,18.56,17.69,4.7,No,No,0-3 Years,Low,Excellent,Low
+V0756,2011,15,Two-Wheeler,No,Tier-1,Male,52.35,42.19,19.4,Yes,No,10+ Years,Very High,Poor,High
+V0757,2020,6,Car,No,Tier-1,Female,17.04,15.47,9.2,No,No,4-6 Years,Moderate,Good,Medium
+V0758,2019,7,Car,No,Tier-1,Male,20.86,18.85,9.6,No,Yes,7-10 Years,Moderate,Good,Medium
+V0759,2021,5,Car,No,Tier-3+/Rural,Male,20.32,18.92,6.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V0760,2015,11,Car,No,Tier-1,Female,17.17,14.9,13.2,Yes,No,10+ Years,High,Average,High
+V0761,2021,5,Two-Wheeler,No,Tier-3+/Rural,Male,48.05,43.28,9.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V0762,2019,7,Two-Wheeler,No,Tier-1,Male,54.36,48.08,11.6,Yes,No,7-10 Years,High,Average,High
+V0763,2021,5,Two-Wheeler,No,Tier-1,Male,58.33,51.77,11.2,Yes,No,4-6 Years,High,Average,High
+V0764,2012,14,Car,No,Tier-1,Male,17.63,16.04,9.0,No,Yes,10+ Years,Moderate,Good,Medium
+V0765,2019,7,Two-Wheeler,No,Tier-1,Male,59.7,52.58,11.9,Yes,No,7-10 Years,High,Average,High
+V0766,2020,6,Car,No,Tier-3+/Rural,Male,18.27,16.68,8.7,No,Yes,4-6 Years,Moderate,Good,Medium
+V0767,2016,10,Car,No,Tier-2,Male,22.4,20.26,9.6,No,Yes,7-10 Years,Moderate,Good,Medium
+V0768,2015,11,Car,No,Tier-1,Male,15.81,12.65,20.0,Yes,No,10+ Years,Very High,Poor,High
+V0769,2016,10,Two-Wheeler,No,Tier-2,Male,48.36,38.41,20.6,Yes,Yes,7-10 Years,Very High,Poor,High
+V0770,2018,8,Two-Wheeler,No,Tier-2,Male,26.27,23.69,9.8,No,Yes,7-10 Years,Moderate,Good,Medium
+V0771,2014,12,Car,No,Tier-3+/Rural,Male,18.33,15.18,17.2,Yes,Yes,10+ Years,Very High,Poor,High
+V0772,2025,1,Two-Wheeler,Yes,Tier-3+/Rural,Male,48.73,46.9,3.8,No,Yes,0-3 Years,Low,Excellent,Low
+V0773,2019,7,Two-Wheeler,No,Tier-2,Male,34.5,29.95,13.2,Yes,No,7-10 Years,High,Average,High
+V0774,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Female,48.42,46.61,3.7,No,No,0-3 Years,Low,Excellent,Low
+V0775,2026,0,Car,Yes,Tier-3+/Rural,Male,18.49,18.18,1.7,No,No,,Low,Excellent,Low
+V0776,2013,13,Two-Wheeler,No,Tier-2,Male,40.99,31.54,23.0,Yes,Yes,10+ Years,Very High,Poor,High
+V0777,2021,5,Two-Wheeler,No,Tier-2,Male,37.25,32.71,12.2,Yes,Yes,4-6 Years,High,Average,High
+V0778,2023,3,Two-Wheeler,Yes,Tier-1,Male,41.21,40.18,2.5,No,No,0-3 Years,Low,Excellent,Low
+V0779,2021,5,Car,No,Tier-2,Female,12.41,11.68,5.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V0780,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,44.19,39.54,10.5,Yes,No,7-10 Years,High,Average,High
+V0781,2019,7,Car,No,Tier-1,Female,15.71,14.43,8.2,No,Yes,7-10 Years,Moderate,Good,Medium
+V0782,2012,14,Two-Wheeler,No,Tier-3+/Rural,Male,42.55,35.96,15.5,Yes,Yes,10+ Years,Very High,Poor,High
+V0783,2020,6,Car,No,Tier-3+/Rural,Male,14.39,12.77,11.2,Yes,Yes,4-6 Years,High,Average,High
+V0784,2026,0,Car,Yes,Tier-1,Male,12.84,12.53,2.4,No,No,,Low,Excellent,Low
+V0785,2025,1,Car,Yes,Tier-2,Male,15.3,15.01,1.9,No,No,0-3 Years,Low,Excellent,Low
+V0786,2012,14,Car,No,Tier-3+/Rural,Male,19.3,16.27,15.7,Yes,No,10+ Years,Very High,Poor,High
+V0787,2022,4,Car,No,Tier-3+/Rural,Male,14.44,13.37,7.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0788,2018,8,Car,No,Tier-1,Male,13.39,12.12,9.4,No,No,7-10 Years,Moderate,Good,Medium
+V0789,2024,2,Car,Yes,Tier-1,Female,16.47,16.19,1.7,No,No,0-3 Years,Low,Excellent,Low
+V0790,2012,14,Car,No,Tier-2,Male,17.5,15.25,12.9,Yes,Yes,10+ Years,High,Average,High
+V0791,2025,1,Two-Wheeler,Yes,Tier-1,Male,49.44,47.6,3.7,No,No,0-3 Years,Low,Excellent,Low
+V0792,2023,3,Two-Wheeler,Yes,Tier-1,Female,48.37,46.63,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0793,2014,12,Two-Wheeler,No,Tier-1,Female,40.68,36.43,10.5,Yes,No,10+ Years,High,Average,High
+V0794,2013,13,Car,No,Tier-1,Male,18.16,16.57,8.7,No,No,10+ Years,Moderate,Good,Medium
+V0795,2023,3,Car,Yes,Tier-2,Male,12.54,12.16,3.0,No,No,0-3 Years,Low,Excellent,Low
+V0796,2015,11,Two-Wheeler,No,Tier-2,Male,48.77,40.71,16.5,Yes,Yes,10+ Years,Very High,Poor,High
+V0797,2020,6,Car,No,Tier-2,Male,12.75,11.45,10.2,Yes,Yes,4-6 Years,High,Average,High
+V0798,2024,2,Car,Yes,Tier-2,Male,12.0,11.7,2.5,No,No,0-3 Years,Low,Excellent,Low
+V0799,2020,6,Two-Wheeler,No,Tier-1,Male,33.31,30.02,9.9,No,No,4-6 Years,Moderate,Good,Medium
+V0800,2019,7,Two-Wheeler,No,Tier-1,Male,48.68,42.11,13.5,Yes,No,7-10 Years,High,Average,High
+V0801,2019,7,Car,No,Tier-1,Male,16.24,14.68,9.6,No,Yes,7-10 Years,Moderate,Good,Medium
+V0802,2013,13,Two-Wheeler,No,Tier-1,Male,40.28,37.6,6.7,No,No,10+ Years,Moderate,Good,Medium
+V0803,2025,1,Car,Yes,Tier-1,Female,22.17,21.46,3.2,No,No,0-3 Years,Low,Excellent,Low
+V0804,2018,8,Two-Wheeler,No,Tier-1,Male,42.97,36.47,15.1,Yes,No,7-10 Years,Very High,Poor,High
+V0805,2016,10,Car,No,Tier-1,Male,22.16,20.34,8.2,No,Yes,7-10 Years,Moderate,Good,Medium
+V0806,2017,9,Car,No,Tier-1,Male,11.65,10.01,14.1,Yes,No,7-10 Years,High,Average,High
+V0807,2025,1,Two-Wheeler,Yes,Tier-2,Female,37.42,36.38,2.8,No,No,0-3 Years,Low,Excellent,Low
+V0808,2014,12,Car,No,Tier-2,Male,9.39,8.04,14.4,Yes,No,10+ Years,High,Average,High
+V0809,2023,3,Two-Wheeler,Yes,Tier-3+/Rural,Female,54.99,53.24,3.2,No,Yes,0-3 Years,Low,Excellent,Low
+V0810,2022,4,Car,No,Tier-3+/Rural,Male,12.7,11.12,12.4,Yes,No,4-6 Years,High,Average,High
+V0811,2023,3,Two-Wheeler,Yes,Tier-2,Male,32.51,31.5,3.1,No,No,0-3 Years,Low,Excellent,Low
+V0812,2026,0,Two-Wheeler,Yes,Tier-1,Male,49.35,47.24,4.3,No,No,,Low,Excellent,Low
+V0813,2023,3,Car,Yes,Tier-2,Male,18.33,17.8,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0814,2025,1,Two-Wheeler,Yes,Tier-1,Female,57.32,55.8,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0815,2015,11,Car,No,Tier-1,Male,21.44,19.08,11.0,Yes,No,10+ Years,High,Average,High
+V0816,2023,3,Car,Yes,Tier-1,Male,13.94,13.78,1.2,No,No,0-3 Years,Low,Excellent,Low
+V0817,2020,6,Car,No,Tier-1,Male,16.66,15.02,9.8,No,Yes,4-6 Years,Moderate,Good,Medium
+V0818,2020,6,Two-Wheeler,No,Tier-1,Male,38.19,32.4,15.2,Yes,Yes,4-6 Years,Very High,Poor,High
+V0819,2024,2,Two-Wheeler,Yes,Tier-2,Male,43.45,41.95,3.5,No,No,0-3 Years,Low,Excellent,Low
+V0820,2025,1,Two-Wheeler,Yes,Tier-3+/Rural,Male,48.11,46.34,3.7,No,No,0-3 Years,Low,Excellent,Low
+V0821,2022,4,Two-Wheeler,No,Tier-2,Female,38.14,35.18,7.8,No,No,4-6 Years,Moderate,Good,Medium
+V0822,2020,6,Two-Wheeler,No,Tier-2,Female,47.16,43.26,8.3,No,No,4-6 Years,Moderate,Good,Medium
+V0823,2019,7,Car,No,Tier-2,Female,18.97,16.71,12.0,Yes,No,7-10 Years,High,Average,High
+V0824,2019,7,Two-Wheeler,No,Tier-1,Male,43.04,36.57,15.0,Yes,No,7-10 Years,High,Poor,High
+V0825,2018,8,Two-Wheeler,No,Tier-2,Male,45.39,39.28,13.5,Yes,Yes,7-10 Years,High,Average,High
+V0826,2019,7,Car,No,Tier-2,Male,15.87,14.06,11.4,Yes,No,7-10 Years,High,Average,High
+V0827,2014,12,Two-Wheeler,No,Tier-1,Male,46.31,39.75,14.2,Yes,Yes,10+ Years,High,Average,High
+V0828,2013,13,Car,No,Tier-1,Male,13.87,11.8,14.9,Yes,No,10+ Years,High,Average,High
+V0829,2022,4,Car,No,Tier-3+/Rural,Male,14.32,13.36,6.7,No,No,4-6 Years,Moderate,Good,Medium
+V0830,2019,7,Car,No,Tier-2,Male,21.23,20.24,4.7,No,No,7-10 Years,Low,Excellent,Low
+V0831,2025,1,Car,Yes,Tier-2,Male,16.92,16.61,1.9,No,No,0-3 Years,Low,Excellent,Low
+V0832,2021,5,Car,No,Tier-2,Female,16.52,15.01,9.1,No,No,4-6 Years,Moderate,Good,Medium
+V0833,2012,14,Two-Wheeler,No,Tier-1,Male,47.59,41.55,12.7,Yes,No,10+ Years,High,Average,High
+V0834,2015,11,Two-Wheeler,No,Tier-2,Male,30.48,28.23,7.4,No,No,10+ Years,Moderate,Good,Medium
+V0835,2016,10,Car,No,Tier-1,Male,19.92,17.16,13.8,Yes,Yes,7-10 Years,High,Average,High
+V0836,2026,0,Car,Yes,Tier-1,Male,13.84,13.47,2.7,No,No,,Low,Excellent,Low
+V0837,2016,10,Car,No,Tier-2,Female,15.18,13.86,8.7,No,Yes,7-10 Years,Moderate,Good,Medium
+V0838,2020,6,Car,No,Tier-1,Male,15.36,14.15,7.9,No,No,4-6 Years,Moderate,Good,Medium
+V0839,2025,1,Two-Wheeler,Yes,Tier-3+/Rural,Female,45.15,43.94,2.7,No,No,0-3 Years,Low,Excellent,Low
+V0840,2026,0,Car,Yes,Tier-1,Female,13.9,13.57,2.4,No,Yes,,Low,Excellent,Low
+V0841,2017,9,Two-Wheeler,No,Tier-2,Male,41.13,33.66,18.2,Yes,Yes,7-10 Years,Very High,Poor,High
+V0842,2012,14,Two-Wheeler,No,Tier-2,Male,44.87,42.43,5.4,No,No,10+ Years,Moderate,Good,Medium
+V0843,2015,11,Two-Wheeler,No,Tier-2,Male,35.28,33.49,5.1,No,No,10+ Years,Moderate,Good,Medium
+V0844,2013,13,Two-Wheeler,No,Tier-2,Male,43.64,37.53,14.0,Yes,Yes,10+ Years,High,Average,High
+V0845,2016,10,Car,No,Tier-3+/Rural,Male,14.55,12.45,14.4,Yes,No,7-10 Years,High,Average,High
+V0846,2020,6,Two-Wheeler,No,Tier-2,Female,42.78,38.41,10.2,Yes,No,4-6 Years,High,Average,High
+V0847,2024,2,Two-Wheeler,Yes,Tier-2,Male,25.0,24.38,2.5,No,Yes,0-3 Years,Low,Excellent,Low
+V0848,2020,6,Two-Wheeler,No,Tier-2,Female,35.98,33.73,6.2,No,No,4-6 Years,Moderate,Good,Medium
+V0849,2021,5,Two-Wheeler,No,Tier-1,Male,56.71,51.62,9.0,No,No,4-6 Years,Moderate,Good,Medium
+V0850,2016,10,Two-Wheeler,No,Tier-1,Female,51.64,45.44,12.0,Yes,Yes,7-10 Years,High,Average,High
+V0851,2023,3,Two-Wheeler,Yes,Tier-1,Male,55.55,53.02,4.6,No,No,0-3 Years,Low,Excellent,Low
+V0852,2021,5,Car,No,Tier-1,Male,11.64,10.71,8.0,No,No,4-6 Years,Moderate,Good,Medium
+V0853,2023,3,Two-Wheeler,Yes,Tier-1,Male,50.38,48.9,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0854,2025,1,Two-Wheeler,Yes,Tier-1,Male,41.38,39.11,5.5,No,No,0-3 Years,Moderate,Good,Medium
+V0855,2018,8,Car,No,Tier-2,Female,19.86,18.19,8.4,No,No,7-10 Years,Moderate,Good,Medium
+V0856,2014,12,Two-Wheeler,No,Tier-1,Male,54.17,45.23,16.5,Yes,No,10+ Years,Very High,Poor,High
+V0857,2017,9,Car,No,Tier-3+/Rural,Male,15.57,12.94,16.9,Yes,No,7-10 Years,Very High,Poor,High
+V0858,2019,7,Two-Wheeler,No,Tier-1,Male,64.95,57.68,11.2,Yes,Yes,7-10 Years,High,Average,High
+V0859,2025,1,Car,Yes,Tier-2,Male,18.68,18.06,3.3,No,No,0-3 Years,Low,Excellent,Low
+V0860,2019,7,Car,No,Tier-1,Male,11.59,10.48,9.6,No,No,7-10 Years,Moderate,Good,Medium
+V0861,2022,4,Two-Wheeler,No,Tier-2,Male,43.75,39.68,9.3,No,No,4-6 Years,Moderate,Good,Medium
+V0862,2020,6,Car,No,Tier-1,Male,15.94,14.78,7.3,No,Yes,4-6 Years,Moderate,Good,Medium
+V0863,2016,10,Car,No,Tier-2,Male,12.82,10.84,15.5,Yes,No,7-10 Years,Very High,Poor,High
+V0864,2018,8,Car,No,Tier-1,Male,9.75,8.28,15.1,Yes,Yes,7-10 Years,Very High,Poor,High
+V0865,2021,5,Car,No,Tier-3+/Rural,Female,15.59,13.62,12.6,Yes,No,4-6 Years,High,Average,High
+V0866,2021,5,Two-Wheeler,No,Tier-1,Male,36.74,33.09,9.9,No,No,4-6 Years,Moderate,Good,Medium
+V0867,2019,7,Two-Wheeler,No,Tier-2,Male,35.16,31.09,11.6,Yes,Yes,7-10 Years,High,Average,High
+V0868,2017,9,Car,No,Tier-1,Male,17.07,15.34,10.1,Yes,No,7-10 Years,High,Average,High
+V0869,2022,4,Two-Wheeler,No,Tier-2,Male,43.43,39.86,8.2,No,No,4-6 Years,Moderate,Good,Medium
+V0870,2016,10,Car,No,Tier-2,Male,15.87,12.97,18.3,Yes,No,7-10 Years,Very High,Poor,High
+V0871,2025,1,Two-Wheeler,Yes,Tier-1,Male,49.45,47.23,4.5,No,No,0-3 Years,Low,Excellent,Low
+V0872,2016,10,Car,No,Tier-1,Male,14.65,13.1,10.5,Yes,No,7-10 Years,High,Average,High
+V0873,2014,12,Car,No,Tier-1,Male,14.46,12.75,11.8,Yes,No,10+ Years,High,Average,High
+V0874,2020,6,Car,No,Tier-1,Male,13.97,11.8,15.5,Yes,Yes,4-6 Years,Very High,Poor,High
+V0875,2020,6,Two-Wheeler,No,Tier-3+/Rural,Female,49.26,44.68,9.3,No,No,4-6 Years,Moderate,Good,Medium
+V0876,2020,6,Car,No,Tier-1,Male,19.86,16.99,14.5,Yes,No,4-6 Years,High,Average,High
+V0877,2019,7,Car,No,Tier-1,Male,14.08,12.72,9.6,No,No,7-10 Years,Moderate,Good,Medium
+V0878,2026,0,Two-Wheeler,Yes,Tier-3+/Rural,Male,44.16,42.73,3.2,No,No,,Low,Excellent,Low
+V0879,2020,6,Two-Wheeler,No,Tier-1,Male,28.01,25.75,8.1,No,Yes,4-6 Years,Moderate,Good,Medium
+V0880,2020,6,Car,No,Tier-1,Female,15.39,13.57,11.8,Yes,No,4-6 Years,High,Average,High
+V0881,2019,7,Two-Wheeler,No,Tier-2,Male,46.61,40.51,13.1,Yes,Yes,7-10 Years,High,Average,High
+V0882,2013,13,Two-Wheeler,No,Tier-3+/Rural,Male,36.73,33.29,9.3,No,Yes,10+ Years,Moderate,Good,Medium
+V0883,2021,5,Car,No,Tier-2,Male,11.02,10.14,7.9,No,No,4-6 Years,Moderate,Good,Medium
+V0884,2017,9,Two-Wheeler,No,Tier-2,Male,42.11,34.48,18.1,Yes,No,7-10 Years,Very High,Poor,High
+V0885,2021,5,Car,No,Tier-3+/Rural,Female,12.9,11.79,8.6,No,Yes,4-6 Years,Moderate,Good,Medium
+V0886,2012,14,Two-Wheeler,No,Tier-1,Male,50.37,44.44,11.8,Yes,No,10+ Years,High,Average,High
+V0887,2026,0,Car,Yes,Tier-3+/Rural,Female,16.86,16.18,4.0,No,No,,Low,Excellent,Low
+V0888,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,41.75,36.61,12.3,Yes,Yes,7-10 Years,High,Average,High
+V0889,2024,2,Car,Yes,Tier-3+/Rural,Female,16.22,15.8,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0890,2020,6,Car,No,Tier-1,Male,14.57,13.16,9.6,No,No,4-6 Years,Moderate,Good,Medium
+V0891,2013,13,Two-Wheeler,No,Tier-1,Male,44.67,40.85,8.6,No,No,10+ Years,Moderate,Good,Medium
+V0892,2023,3,Car,Yes,Tier-2,Female,17.64,17.27,2.1,No,Yes,0-3 Years,Low,Excellent,Low
+V0893,2021,5,Two-Wheeler,No,Tier-2,Male,41.47,37.59,9.4,No,No,4-6 Years,Moderate,Good,Medium
+V0894,2022,4,Two-Wheeler,No,Tier-2,Male,48.7,44.27,9.1,No,No,4-6 Years,Moderate,Good,Medium
+V0895,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,55.79,52.39,6.1,No,Yes,7-10 Years,Moderate,Good,Medium
+V0896,2021,5,Car,No,Tier-2,Male,22.25,20.73,6.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V0897,2023,3,Two-Wheeler,Yes,Tier-1,Male,50.49,49.52,1.9,No,No,0-3 Years,Low,Excellent,Low
+V0898,2021,5,Car,No,Tier-1,Male,10.46,9.37,10.4,Yes,Yes,4-6 Years,High,Average,High
+V0899,2018,8,Car,No,Tier-1,Female,15.06,14.59,3.1,No,No,7-10 Years,Low,Excellent,Low
+V0900,2021,5,Two-Wheeler,No,Tier-1,Female,37.99,35.72,6.0,No,No,4-6 Years,Moderate,Good,Medium
+V0901,2021,5,Two-Wheeler,No,Tier-1,Male,43.36,41.88,3.4,No,No,4-6 Years,Low,Excellent,Low
+V0902,2025,1,Car,Yes,Tier-3+/Rural,Male,16.73,16.16,3.4,No,No,0-3 Years,Low,Excellent,Low
+V0903,2018,8,Car,No,Tier-2,Male,13.7,13.2,3.6,No,No,7-10 Years,Low,Excellent,Low
+V0904,2019,7,Two-Wheeler,No,Tier-2,Male,30.02,27.29,9.1,No,No,7-10 Years,Moderate,Good,Medium
+V0905,2023,3,Two-Wheeler,Yes,Tier-1,Female,34.23,32.64,4.6,No,No,0-3 Years,Low,Excellent,Low
+V0906,2020,6,Car,No,Tier-2,Male,12.75,10.96,14.0,Yes,No,4-6 Years,High,Average,High
+V0907,2022,4,Two-Wheeler,No,Tier-3+/Rural,Male,44.44,42.85,3.6,No,No,4-6 Years,Low,Excellent,Low
+V0908,2019,7,Car,No,Tier-3+/Rural,Male,18.54,16.7,9.9,No,No,7-10 Years,Moderate,Good,Medium
+V0909,2016,10,Car,No,Tier-2,Male,10.18,9.2,9.5,No,No,7-10 Years,Moderate,Good,Medium
+V0910,2022,4,Two-Wheeler,No,Tier-3+/Rural,Female,41.53,39.28,5.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0911,2015,11,Two-Wheeler,No,Tier-2,Male,53.72,46.48,13.5,Yes,Yes,10+ Years,High,Average,High
+V0912,2016,10,Car,No,Tier-2,Male,11.65,9.37,19.5,Yes,No,7-10 Years,Very High,Poor,High
+V0913,2021,5,Car,No,Tier-3+/Rural,Female,16.69,14.89,10.8,Yes,No,4-6 Years,High,Average,High
+V0914,2022,4,Car,No,Tier-1,Female,16.2,15.09,6.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V0915,2024,2,Two-Wheeler,Yes,Tier-1,Male,33.78,32.53,3.7,No,No,0-3 Years,Low,Excellent,Low
+V0916,2017,9,Car,No,Tier-1,Female,15.31,14.71,3.9,No,No,7-10 Years,Low,Excellent,Low
+V0917,2014,12,Car,No,Tier-2,Male,15.49,13.84,10.6,Yes,No,10+ Years,High,Average,High
+V0918,2025,1,Two-Wheeler,Yes,Tier-2,Female,44.14,43.17,2.2,No,No,0-3 Years,Low,Excellent,Low
+V0919,2015,11,Car,No,Tier-2,Male,12.02,10.3,14.4,Yes,Yes,10+ Years,High,Average,High
+V0920,2016,10,Two-Wheeler,No,Tier-1,Male,48.06,41.77,13.1,Yes,Yes,7-10 Years,High,Average,High
+V0921,2017,9,Car,No,Tier-1,Male,14.63,12.68,13.4,Yes,Yes,7-10 Years,High,Average,High
+V0922,2020,6,Two-Wheeler,No,Tier-3+/Rural,Male,45.12,41.29,8.5,No,Yes,4-6 Years,Moderate,Good,Medium
+V0923,2024,2,Car,Yes,Tier-1,Male,18.55,17.98,3.0,No,No,0-3 Years,Low,Excellent,Low
+V0924,2022,4,Car,No,Tier-3+/Rural,Male,17.66,15.79,10.6,Yes,No,4-6 Years,High,Average,High
+V0925,2022,4,Car,No,Tier-1,Male,13.75,12.45,9.4,No,Yes,4-6 Years,Moderate,Good,Medium
+V0926,2016,10,Two-Wheeler,No,Tier-2,Male,45.14,39.4,12.7,Yes,Yes,7-10 Years,High,Average,High
+V0927,2018,8,Two-Wheeler,No,Tier-2,Male,46.47,41.73,10.2,Yes,No,7-10 Years,High,Average,High
+V0928,2020,6,Car,No,Tier-3+/Rural,Male,13.51,11.96,11.5,Yes,No,4-6 Years,High,Average,High
+V0929,2015,11,Car,No,Tier-1,Female,16.44,14.55,11.5,Yes,Yes,10+ Years,High,Average,High
+V0930,2017,9,Two-Wheeler,No,Tier-3+/Rural,Female,37.71,32.53,13.7,Yes,Yes,7-10 Years,High,Average,High
+V0931,2018,8,Car,No,Tier-2,Male,15.81,13.84,12.5,Yes,No,7-10 Years,High,Average,High
+V0932,2015,11,Car,No,Tier-2,Male,11.11,10.1,9.0,No,Yes,10+ Years,Moderate,Good,Medium
+V0933,2020,6,Two-Wheeler,No,Tier-2,Male,29.87,25.57,14.4,Yes,No,4-6 Years,High,Average,High
+V0934,2022,4,Car,No,Tier-1,Male,13.68,13.0,5.0,No,No,4-6 Years,Low,Good,Medium
+V0935,2013,13,Car,No,Tier-2,Female,19.08,16.7,12.4,Yes,Yes,10+ Years,High,Average,High
+V0936,2020,6,Car,No,Tier-1,Male,14.14,13.27,6.1,No,No,4-6 Years,Moderate,Good,Medium
+V0937,2022,4,Car,No,Tier-1,Male,14.12,11.93,15.6,Yes,Yes,4-6 Years,Very High,Poor,High
+V0938,2022,4,Car,No,Tier-2,Male,19.64,18.17,7.5,No,No,4-6 Years,Moderate,Good,Medium
+V0939,2023,3,Two-Wheeler,Yes,Tier-2,Male,41.23,40.2,2.5,No,No,0-3 Years,Low,Excellent,Low
+V0940,2019,7,Two-Wheeler,No,Tier-1,Female,52.39,48.26,7.9,No,No,7-10 Years,Moderate,Good,Medium
+V0941,2023,3,Car,Yes,Tier-1,Male,18.28,17.72,3.1,No,No,0-3 Years,Low,Excellent,Low
+V0942,2017,9,Two-Wheeler,No,Tier-1,Male,34.43,30.12,12.5,Yes,Yes,7-10 Years,High,Average,High
+V0943,2018,8,Car,No,Tier-1,Male,15.97,14.6,8.6,No,No,7-10 Years,Moderate,Good,Medium
+V0944,2016,10,Two-Wheeler,No,Tier-2,Female,38.98,38.98,0.0,No,Yes,7-10 Years,,Excellent,Low
+V0945,2019,7,Car,No,Tier-1,Male,18.71,17.0,9.2,No,No,7-10 Years,Moderate,Good,Medium
+V0946,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,34.89,31.73,9.1,No,No,7-10 Years,Moderate,Good,Medium
+V0947,2017,9,Car,No,Tier-1,Female,20.46,16.64,18.7,Yes,No,7-10 Years,Very High,Poor,High
+V0948,2022,4,Car,No,Tier-1,Male,15.05,13.11,12.9,Yes,No,4-6 Years,High,Average,High
+V0949,2018,8,Car,No,Tier-3+/Rural,Female,16.06,14.71,8.4,No,No,7-10 Years,Moderate,Good,Medium
+V0950,2017,9,Car,No,Tier-1,Male,18.28,15.05,17.7,Yes,Yes,7-10 Years,Very High,Poor,High
+V0951,2015,11,Car,No,Tier-1,Male,16.07,14.62,9.0,No,No,10+ Years,Moderate,Good,Medium
+V0952,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,33.43,29.65,11.3,Yes,No,7-10 Years,High,Average,High
+V0953,2018,8,Two-Wheeler,No,Tier-3+/Rural,Male,48.94,45.38,7.3,No,No,7-10 Years,Moderate,Good,Medium
+V0954,2018,8,Car,No,Tier-2,Male,18.68,17.66,5.4,No,No,7-10 Years,Moderate,Good,Medium
+V0955,2017,9,Two-Wheeler,No,Tier-1,Male,43.67,37.92,13.2,Yes,No,7-10 Years,High,Average,High
+V0956,2022,4,Two-Wheeler,No,Tier-2,Male,53.39,46.34,13.2,Yes,No,4-6 Years,High,Average,High
+V0957,2024,2,Two-Wheeler,Yes,Tier-3+/Rural,Male,39.24,38.0,3.2,No,Yes,0-3 Years,Low,Excellent,Low
+V0958,2020,6,Two-Wheeler,No,Tier-3+/Rural,Male,55.81,48.28,13.5,Yes,No,4-6 Years,High,Average,High
+V0959,2021,5,Two-Wheeler,No,Tier-1,Male,56.56,52.74,6.8,No,No,4-6 Years,Moderate,Good,Medium
+V0960,2023,3,Car,Yes,Tier-1,Male,21.42,20.56,4.0,No,No,0-3 Years,Low,Excellent,Low
+V0961,2026,0,Two-Wheeler,Yes,Tier-1,Female,37.16,36.28,2.3,No,No,,Low,Excellent,Low
+V0962,2021,5,Two-Wheeler,No,Tier-1,Female,27.51,24.85,9.7,No,No,4-6 Years,Moderate,Good,Medium
+V0963,2024,2,Car,Yes,Tier-2,Male,15.49,14.99,3.2,No,No,0-3 Years,Low,Excellent,Low
+V0964,2024,2,Car,Yes,Tier-1,Male,12.05,11.61,3.7,No,No,0-3 Years,Low,Excellent,Low
+V0965,2022,4,Car,No,Tier-1,Male,12.89,11.63,9.8,No,No,4-6 Years,Moderate,Good,Medium
+V0966,2019,7,Two-Wheeler,No,Tier-1,Female,54.39,50.7,6.8,No,No,7-10 Years,Moderate,Good,Medium
+V0967,2013,13,Car,No,Tier-2,Male,19.41,15.92,18.0,Yes,Yes,10+ Years,Very High,Poor,High
+V0968,2011,15,Two-Wheeler,No,Tier-1,Female,41.61,32.54,21.8,Yes,Yes,10+ Years,Very High,Poor,High
+V0969,2020,6,Two-Wheeler,No,Tier-1,Male,49.2,45.63,7.2,No,No,4-6 Years,Moderate,Good,Medium
+V0970,2020,6,Two-Wheeler,No,Tier-1,Male,36.09,34.83,3.5,No,No,4-6 Years,Low,Excellent,Low
+V0971,2019,7,Car,No,Tier-3+/Rural,Female,20.65,18.49,10.5,Yes,No,7-10 Years,High,Average,High
+V0972,2020,6,Two-Wheeler,No,Tier-1,Male,53.71,49.41,8.0,No,Yes,4-6 Years,Moderate,Good,Medium
+V0973,2020,6,Two-Wheeler,No,Tier-2,Female,46.69,42.67,8.6,No,Yes,4-6 Years,Moderate,Good,Medium
+V0974,2023,3,Car,Yes,Tier-1,Male,14.51,14.0,3.6,No,No,0-3 Years,Low,Excellent,Low
+V0975,2014,12,Two-Wheeler,No,Tier-1,Male,54.07,47.61,11.9,Yes,No,10+ Years,High,Average,High
+V0976,2017,9,Car,No,Tier-1,Male,16.72,14.58,12.8,Yes,No,7-10 Years,High,Average,High
+V0977,2023,3,Two-Wheeler,Yes,Tier-1,Male,26.31,25.54,2.9,No,No,0-3 Years,Low,Excellent,Low
+V0978,2023,3,Car,Yes,Tier-1,Male,18.16,17.34,4.5,No,No,0-3 Years,Low,Excellent,Low
+V0979,2026,0,Car,Yes,Tier-2,Male,19.02,18.45,3.0,No,No,,Low,Excellent,Low
+V0980,2023,3,Car,Yes,Tier-2,Male,14.29,14.03,1.8,No,Yes,0-3 Years,Low,Excellent,Low
+V0981,2024,2,Car,Yes,Tier-1,Male,16.66,16.36,1.8,No,No,0-3 Years,Low,Excellent,Low
+V0982,2018,8,Car,No,Tier-1,Male,18.78,17.01,9.4,No,No,7-10 Years,Moderate,Good,Medium
+V0983,2019,7,Two-Wheeler,No,Tier-2,Male,56.76,53.57,5.6,No,No,7-10 Years,Moderate,Good,Medium
+V0984,2017,9,Car,No,Tier-1,Male,16.04,14.92,7.0,No,No,7-10 Years,Moderate,Good,Medium
+V0985,2021,5,Car,No,Tier-1,Male,12.66,11.28,10.9,Yes,Yes,4-6 Years,High,Average,High
+V0986,2025,1,Two-Wheeler,Yes,Tier-1,Female,44.58,42.94,3.7,No,No,0-3 Years,Low,Excellent,Low
+V0987,2018,8,Two-Wheeler,No,Tier-1,Male,47.81,44.03,7.9,No,No,7-10 Years,Moderate,Good,Medium
+V0988,2020,6,Car,No,Tier-2,Male,17.43,15.71,9.9,No,No,4-6 Years,Moderate,Good,Medium
+V0989,2018,8,Two-Wheeler,No,Tier-3+/Rural,Female,53.39,48.29,9.6,No,No,7-10 Years,Moderate,Good,Medium
+V0990,2016,10,Car,No,Tier-3+/Rural,Male,14.05,11.71,16.7,Yes,No,7-10 Years,Very High,Poor,High
+V0991,2016,10,Two-Wheeler,No,Tier-3+/Rural,Male,45.96,38.28,16.7,Yes,Yes,7-10 Years,Very High,Poor,High
+V0992,2013,13,Car,No,Tier-1,Male,12.56,12.27,2.3,No,No,10+ Years,Low,Excellent,Low
+V0993,2025,1,Two-Wheeler,Yes,Tier-1,Male,41.8,40.64,2.8,No,No,0-3 Years,Low,Excellent,Low
+V0994,2019,7,Two-Wheeler,No,Tier-1,Male,51.72,46.26,10.6,Yes,Yes,7-10 Years,High,Average,High
+V0995,2023,3,Two-Wheeler,Yes,Tier-1,Female,46.19,45.0,2.6,No,No,0-3 Years,Low,Excellent,Low
+V0996,2021,5,Two-Wheeler,No,Tier-1,Female,51.31,46.64,9.1,No,No,4-6 Years,Moderate,Good,Medium
+V0997,2016,10,Two-Wheeler,No,Tier-1,Male,46.55,38.46,17.4,Yes,No,7-10 Years,Very High,Poor,High
+V0998,2016,10,Car,No,Tier-1,Male,9.91,8.49,14.4,Yes,Yes,7-10 Years,High,Average,High
+V0999,2023,3,Two-Wheeler,Yes,Tier-1,Female,39.94,38.14,4.5,No,Yes,0-3 Years,Low,Excellent,Low
+V1000,2017,9,Two-Wheeler,No,Tier-1,Male,39.95,32.33,19.1,Yes,No,7-10 Years,Very High,Poor,High
+V1001,2024,2,Two-Wheeler,Yes,Tier-2,Male,54.8,53.22,2.9,No,No,0-3 Years,Low,Excellent,Low
+V1002,2015,11,Car,No,Tier-1,Male,15.64,13.59,13.1,Yes,No,10+ Years,High,Average,High
+V1003,2021,5,Car,No,Tier-3+/Rural,Male,18.23,18.15,0.4,No,No,4-6 Years,Low,Excellent,Low
+V1004,2023,3,Two-Wheeler,Yes,Tier-1,Male,46.45,45.21,2.7,No,No,0-3 Years,Low,Excellent,Low
+V1005,2017,9,Car,No,Tier-2,Male,18.92,17.43,7.9,No,Yes,7-10 Years,Moderate,Good,Medium
+V1006,2017,9,Car,No,Tier-1,Male,9.53,8.1,15.0,Yes,No,7-10 Years,High,Poor,High
+V1007,2025,1,Car,Yes,Tier-2,Male,17.69,17.13,3.2,No,No,0-3 Years,Low,Excellent,Low
+V1008,2017,9,Two-Wheeler,No,Tier-1,Female,44.0,36.46,17.1,Yes,Yes,7-10 Years,Very High,Poor,High
+V1009,2019,7,Car,No,Tier-1,Male,17.87,15.51,13.2,Yes,Yes,7-10 Years,High,Average,High
+V1010,2019,7,Car,No,Tier-2,Male,12.54,11.42,8.9,No,No,7-10 Years,Moderate,Good,Medium
+V1011,2017,9,Car,No,Tier-1,Male,16.85,12.76,24.3,Yes,No,7-10 Years,Very High,Poor,High
+V1012,2022,4,Two-Wheeler,No,Tier-1,Male,47.71,43.08,9.7,No,No,4-6 Years,Moderate,Good,Medium
+V1013,2022,4,Two-Wheeler,No,Tier-3+/Rural,Female,48.72,46.25,5.1,No,Yes,4-6 Years,Moderate,Good,Medium
+V1014,2019,7,Car,No,Tier-1,Female,13.13,12.17,7.3,No,No,7-10 Years,Moderate,Good,Medium
+V1015,2023,3,Car,Yes,Tier-2,Male,16.22,15.8,2.6,No,No,0-3 Years,Low,Excellent,Low
+V1016,2016,10,Two-Wheeler,No,Tier-2,Male,43.67,36.4,16.7,Yes,Yes,7-10 Years,Very High,Poor,High
+V1017,2010,16,Car,No,Tier-1,Male,14.36,12.38,13.8,Yes,No,10+ Years,High,Average,High
+V1018,2020,6,Two-Wheeler,No,Tier-1,Male,43.36,39.85,8.1,No,No,4-6 Years,Moderate,Good,Medium
+V1019,2026,0,Car,Yes,Tier-1,Male,16.31,15.85,2.8,No,No,,Low,Excellent,Low
+V1020,2012,14,Two-Wheeler,No,Tier-2,Male,30.22,26.6,12.0,Yes,No,10+ Years,High,Average,High
+V1021,2016,10,Car,No,Tier-1,Male,12.56,10.35,17.7,Yes,No,7-10 Years,Very High,Poor,High
+V1022,2020,6,Two-Wheeler,No,Tier-1,Male,57.07,50.84,10.9,Yes,No,4-6 Years,High,Average,High
+V1023,2023,3,Car,Yes,Tier-1,Male,12.25,11.74,4.2,No,No,0-3 Years,Low,Excellent,Low
+V1024,2014,12,Two-Wheeler,No,Tier-3+/Rural,Male,46.76,40.91,12.5,Yes,No,10+ Years,High,Average,High
+V1025,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,40.89,35.74,12.6,Yes,No,7-10 Years,High,Average,High
+V1026,2022,4,Two-Wheeler,No,Tier-3+/Rural,Male,30.68,29.17,4.9,No,No,4-6 Years,Low,Excellent,Low
+V1027,2018,8,Car,No,Tier-2,Male,20.71,19.71,4.8,No,No,7-10 Years,Low,Excellent,Low
+V1028,2016,10,Car,No,Tier-2,Male,13.85,12.67,8.5,No,Yes,7-10 Years,Moderate,Good,Medium
+V1029,2016,10,Two-Wheeler,No,Tier-2,Male,40.56,34.87,14.0,Yes,Yes,7-10 Years,High,Average,High
+V1030,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,44.56,38.94,12.6,Yes,No,7-10 Years,High,Average,High
+V1031,2020,6,Car,No,Tier-2,Female,18.97,17.61,7.2,No,Yes,4-6 Years,Moderate,Good,Medium
+V1032,2023,3,Car,Yes,Tier-1,Female,22.29,21.73,2.5,No,No,0-3 Years,Low,Excellent,Low
+V1033,2021,5,Car,No,Tier-2,Male,10.71,9.82,8.4,No,No,4-6 Years,Moderate,Good,Medium
+V1034,2021,5,Two-Wheeler,No,Tier-2,Male,38.59,34.45,10.7,Yes,No,4-6 Years,High,Average,High
+V1035,2026,0,Two-Wheeler,Yes,Tier-1,Female,39.01,38.03,2.5,No,No,,Low,Excellent,Low
+V1036,2019,7,Two-Wheeler,No,Tier-1,Male,38.82,35.94,7.4,No,No,7-10 Years,Moderate,Good,Medium
+V1037,2019,7,Two-Wheeler,No,Tier-1,Male,52.76,50.14,5.0,No,Yes,7-10 Years,Low,Good,Medium
+V1038,2024,2,Car,Yes,Tier-3+/Rural,Male,19.66,19.19,2.4,No,No,0-3 Years,Low,Excellent,Low
+V1039,2017,9,Car,No,Tier-1,Male,16.23,13.1,19.3,Yes,Yes,7-10 Years,Very High,Poor,High
+V1040,2022,4,Car,No,Tier-3+/Rural,Male,17.65,16.01,9.3,No,Yes,4-6 Years,Moderate,Good,Medium
+V1041,2022,4,Two-Wheeler,No,Tier-1,Male,52.68,49.11,6.8,No,Yes,4-6 Years,Moderate,Good,Medium
+V1042,2014,12,Car,No,Tier-2,Male,21.85,17.57,19.6,Yes,Yes,10+ Years,Very High,Poor,High
+V1043,2019,7,Car,No,Tier-1,Male,15.81,14.67,7.2,No,Yes,7-10 Years,Moderate,Good,Medium
+V1044,2016,10,Car,No,Tier-3+/Rural,Male,14.4,11.47,20.4,Yes,No,7-10 Years,Very High,Poor,High
+V1045,2016,10,Car,No,Tier-2,Male,13.24,10.55,20.3,Yes,Yes,7-10 Years,Very High,Poor,High
+V1046,2019,7,Two-Wheeler,No,Tier-1,Male,32.98,29.95,9.2,No,No,7-10 Years,Moderate,Good,Medium
+V1047,2017,9,Car,No,Tier-1,Male,11.88,11.02,7.3,No,No,7-10 Years,Moderate,Good,Medium
+V1048,2023,3,Car,Yes,Tier-1,Male,15.24,14.44,5.3,No,Yes,0-3 Years,Moderate,Good,Medium
+V1049,2024,2,Two-Wheeler,Yes,Tier-1,Male,48.45,46.81,3.4,No,No,0-3 Years,Low,Excellent,Low
+V1050,2023,3,Car,Yes,Tier-2,Female,14.49,14.1,2.7,No,No,0-3 Years,Low,Excellent,Low
+V1051,2017,9,Car,No,Tier-3+/Rural,Male,16.84,13.76,18.3,Yes,No,7-10 Years,Very High,Poor,High
+V1052,2017,9,Car,No,Tier-2,Male,23.69,19.63,17.2,Yes,Yes,7-10 Years,Very High,Poor,High
+V1053,2017,9,Two-Wheeler,No,Tier-2,Male,41.32,33.1,19.9,Yes,No,7-10 Years,Very High,Poor,High
+V1054,2015,11,Car,No,Tier-1,Female,14.69,13.07,11.0,Yes,No,10+ Years,High,Average,High
+V1055,2025,1,Two-Wheeler,Yes,Tier-3+/Rural,Female,49.76,48.11,3.3,No,No,0-3 Years,Low,Excellent,Low
+V1056,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,58.75,55.55,5.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V1057,2017,9,Two-Wheeler,No,Tier-1,Male,42.46,35.25,17.0,Yes,Yes,7-10 Years,Very High,Poor,High
+V1058,2023,3,Car,Yes,Tier-3+/Rural,Male,16.49,16.0,3.0,No,No,0-3 Years,Low,Excellent,Low
+V1059,2019,7,Two-Wheeler,No,Tier-1,Male,33.01,29.77,9.8,No,No,7-10 Years,Moderate,Good,Medium
+V1060,2012,14,Car,No,Tier-3+/Rural,Male,10.65,9.23,13.3,Yes,Yes,10+ Years,High,Average,High
+V1061,2015,11,Car,No,Tier-3+/Rural,Male,11.14,9.71,12.9,Yes,No,10+ Years,High,Average,High
+V1062,2021,5,Car,No,Tier-2,Male,10.49,9.82,6.4,No,No,4-6 Years,Moderate,Good,Medium
+V1063,2022,4,Car,No,Tier-1,Male,17.14,15.19,11.4,Yes,Yes,4-6 Years,High,Average,High
+V1064,2016,10,Car,No,Tier-2,Female,11.91,9.45,20.7,Yes,Yes,7-10 Years,Very High,Poor,High
+V1065,2024,2,Car,Yes,Tier-1,Male,19.77,19.28,2.4,No,No,0-3 Years,Low,Excellent,Low
+V1066,2023,3,Car,Yes,Tier-3+/Rural,Male,16.09,15.52,3.6,No,No,0-3 Years,Low,Excellent,Low
+V1067,2023,3,Car,Yes,Tier-1,Male,15.27,14.74,3.4,No,No,0-3 Years,Low,Excellent,Low
+V1068,2017,9,Two-Wheeler,No,Tier-2,Female,41.83,35.96,14.0,Yes,No,7-10 Years,High,Average,High
+V1069,2012,14,Two-Wheeler,No,Tier-3+/Rural,Female,41.78,38.8,7.1,No,Yes,10+ Years,Moderate,Good,Medium
+V1070,2023,3,Car,Yes,Tier-1,Male,13.59,13.36,1.7,No,No,0-3 Years,Low,Excellent,Low
+V1071,2018,8,Two-Wheeler,No,Tier-1,Female,33.85,31.6,6.7,No,No,7-10 Years,Moderate,Good,Medium
+V1072,2021,5,Car,No,Tier-2,Female,19.57,19.06,2.6,No,No,4-6 Years,Low,Excellent,Low
+V1073,2022,4,Car,No,Tier-1,Female,17.06,14.81,13.2,Yes,No,4-6 Years,High,Average,High
+V1074,2015,11,Car,No,Tier-1,Female,15.3,12.9,15.7,Yes,No,10+ Years,Very High,Poor,High
+V1075,2022,4,Car,No,Tier-1,Male,17.92,16.33,8.9,No,No,4-6 Years,Moderate,Good,Medium
+V1076,2025,1,Car,Yes,Tier-1,Female,16.03,15.9,0.8,No,No,0-3 Years,Low,Excellent,Low
+V1077,2022,4,Car,No,Tier-2,Male,17.15,16.54,3.5,No,Yes,4-6 Years,Low,Excellent,Low
+V1078,2019,7,Car,No,Tier-2,Female,13.55,12.33,9.0,No,No,7-10 Years,Moderate,Good,Medium
+V1079,2024,2,Car,Yes,Tier-1,Male,22.21,21.11,5.0,No,No,0-3 Years,Low,Good,Medium
+V1080,2020,6,Car,No,Tier-1,Female,14.26,13.28,6.9,No,No,4-6 Years,Moderate,Good,Medium
+V1081,2022,4,Car,No,Tier-1,Female,20.67,18.27,11.6,Yes,Yes,4-6 Years,High,Average,High
+V1082,2023,3,Car,Yes,Tier-1,Male,15.43,15.04,2.5,No,No,0-3 Years,Low,Excellent,Low
+V1083,2022,4,Car,No,Tier-2,Female,18.42,16.73,9.2,No,No,4-6 Years,Moderate,Good,Medium
+V1084,2017,9,Car,No,Tier-1,Male,18.2,14.66,19.5,Yes,No,7-10 Years,Very High,Poor,High
+V1085,2014,12,Car,No,Tier-2,Male,19.44,17.02,12.4,Yes,No,10+ Years,High,Average,High
+V1086,2017,9,Car,No,Tier-3+/Rural,Male,13.48,12.01,10.9,Yes,Yes,7-10 Years,High,Average,High
+V1087,2020,6,Car,No,Tier-2,Female,19.23,16.68,13.3,Yes,No,4-6 Years,High,Average,High
+V1088,2020,6,Two-Wheeler,No,Tier-2,Male,40.12,36.46,9.1,No,No,4-6 Years,Moderate,Good,Medium
+V1089,2020,6,Car,No,Tier-1,Male,15.22,13.36,12.3,Yes,No,4-6 Years,High,Average,High
+V1090,2019,7,Car,No,Tier-1,Male,16.1,14.99,6.9,No,Yes,7-10 Years,Moderate,Good,Medium
+V1091,2022,4,Car,No,Tier-1,Male,14.43,12.52,13.2,Yes,Yes,4-6 Years,High,Average,High
+V1092,2024,2,Two-Wheeler,Yes,Tier-2,Male,33.33,32.24,3.3,No,No,0-3 Years,Low,Excellent,Low
+V1093,2017,9,Two-Wheeler,No,Tier-3+/Rural,Female,39.79,33.44,16.0,Yes,Yes,7-10 Years,Very High,Poor,High
+V1094,2022,4,Two-Wheeler,No,Tier-1,Male,47.13,42.7,9.4,No,No,4-6 Years,Moderate,Good,Medium
+V1095,2021,5,Two-Wheeler,No,Tier-1,Female,55.13,51.0,7.5,No,No,4-6 Years,Moderate,Good,Medium
+V1096,2020,6,Car,No,Tier-1,Male,20.83,18.96,9.0,No,No,4-6 Years,Moderate,Good,Medium
+V1097,2016,10,Two-Wheeler,No,Tier-2,Female,25.0,22.0,12.0,Yes,No,7-10 Years,High,Average,High
+V1098,2023,3,Car,Yes,Tier-2,Male,22.36,21.48,4.0,No,No,0-3 Years,Low,Excellent,Low
+V1099,2025,1,Two-Wheeler,Yes,Tier-2,Male,40.53,39.4,2.8,No,No,0-3 Years,Low,Excellent,Low
+V1100,2022,4,Car,No,Tier-3+/Rural,Male,16.38,15.64,4.5,No,Yes,4-6 Years,Low,Excellent,Low
+V1101,2024,2,Car,Yes,Tier-1,Male,14.02,13.83,1.3,No,Yes,0-3 Years,Low,Excellent,Low
+V1102,2026,0,Two-Wheeler,Yes,Tier-2,Male,43.46,42.91,1.3,No,No,,Low,Excellent,Low
+V1103,2018,8,Car,No,Tier-2,Female,10.68,9.52,10.9,Yes,No,7-10 Years,High,Average,High
+V1104,2021,5,Two-Wheeler,No,Tier-1,Male,44.82,42.34,5.5,No,No,4-6 Years,Moderate,Good,Medium
+V1105,2020,6,Car,No,Tier-3+/Rural,Male,16.97,15.29,9.9,No,Yes,4-6 Years,Moderate,Good,Medium
+V1106,2026,0,Two-Wheeler,Yes,Tier-1,Male,44.84,43.44,3.1,No,No,,Low,Excellent,Low
+V1107,2014,12,Two-Wheeler,No,Tier-2,Female,53.68,46.32,13.7,Yes,No,10+ Years,High,Average,High
+V1108,2019,7,Car,No,Tier-2,Male,13.32,11.94,10.3,Yes,Yes,7-10 Years,High,Average,High
+V1109,2024,2,Two-Wheeler,Yes,Tier-3+/Rural,Male,50.34,48.75,3.2,No,No,0-3 Years,Low,Excellent,Low
+V1110,2017,9,Two-Wheeler,No,Tier-2,Male,30.71,30.15,1.8,No,No,7-10 Years,Low,Excellent,Low
+V1111,2022,4,Two-Wheeler,No,Tier-1,Male,53.93,49.6,8.0,No,Yes,4-6 Years,Moderate,Good,Medium
+V1112,2019,7,Car,No,Tier-3+/Rural,Male,22.22,19.94,10.3,Yes,No,7-10 Years,High,Average,High
+V1113,2026,0,Car,Yes,Tier-2,Male,20.46,19.51,4.6,No,No,,Low,Excellent,Low
+V1114,2024,2,Two-Wheeler,Yes,Tier-2,Male,37.22,35.48,4.7,No,No,0-3 Years,Low,Excellent,Low
+V1115,2018,8,Car,No,Tier-2,Male,14.39,13.68,4.9,No,No,7-10 Years,Low,Excellent,Low
+V1116,2022,4,Car,No,Tier-1,Male,17.26,15.89,8.0,No,No,4-6 Years,Moderate,Good,Medium
+V1117,2018,8,Car,No,Tier-2,Male,15.79,15.11,4.3,No,No,7-10 Years,Low,Excellent,Low
+V1118,2021,5,Two-Wheeler,No,Tier-3+/Rural,Female,54.17,46.82,13.6,Yes,No,4-6 Years,High,Average,High
+V1119,2021,5,Car,No,Tier-1,Male,17.16,15.09,12.0,Yes,No,4-6 Years,High,Average,High
+V1120,2023,3,Two-Wheeler,Yes,Tier-2,Male,41.64,40.24,3.4,No,No,0-3 Years,Low,Excellent,Low
+V1121,2011,15,Two-Wheeler,No,Tier-3+/Rural,Male,44.64,38.06,14.7,Yes,No,10+ Years,High,Average,High
+V1122,2016,10,Car,No,Tier-3+/Rural,Male,15.24,12.16,20.2,Yes,No,7-10 Years,Very High,Poor,High
+V1123,2022,4,Car,No,Tier-3+/Rural,Female,19.5,17.04,12.6,Yes,No,4-6 Years,High,Average,High
+V1124,2020,6,Two-Wheeler,No,Tier-1,Male,36.34,31.81,12.5,Yes,Yes,4-6 Years,High,Average,High
+V1125,2020,6,Car,No,Tier-3+/Rural,Male,12.92,11.58,10.4,Yes,Yes,4-6 Years,High,Average,High
+V1126,2012,14,Two-Wheeler,No,Tier-1,Male,52.4,45.89,12.4,Yes,Yes,10+ Years,High,Average,High
+V1127,2018,8,Two-Wheeler,No,Tier-2,Male,47.03,41.72,11.3,Yes,Yes,7-10 Years,High,Average,High
+V1128,2023,3,Two-Wheeler,Yes,Tier-2,Female,33.14,31.88,3.8,No,No,0-3 Years,Low,Excellent,Low
+V1129,2012,14,Car,No,Tier-3+/Rural,Male,16.07,13.96,13.1,Yes,Yes,10+ Years,High,Average,High
+V1130,2019,7,Two-Wheeler,No,Tier-3+/Rural,Male,44.94,41.37,7.9,No,No,7-10 Years,Moderate,Good,Medium
+V1131,2025,1,Two-Wheeler,Yes,Tier-2,Female,40.66,38.98,4.1,No,No,0-3 Years,Low,Excellent,Low
+V1132,2012,14,Car,No,Tier-2,Female,18.51,14.53,21.5,Yes,No,10+ Years,Very High,Poor,High
+V1133,2022,4,Two-Wheeler,No,Tier-1,Male,43.66,40.71,6.8,No,No,4-6 Years,Moderate,Good,Medium
+V1134,2017,9,Two-Wheeler,No,Tier-2,Male,35.67,31.1,12.8,Yes,Yes,7-10 Years,High,Average,High
+V1135,2023,3,Two-Wheeler,Yes,Tier-2,Male,59.78,57.78,3.4,No,Yes,0-3 Years,Low,Excellent,Low
+V1136,2022,4,Car,No,Tier-1,Female,14.05,12.58,10.5,Yes,No,4-6 Years,High,Average,High
+V1137,2024,2,Car,Yes,Tier-2,Female,21.27,20.75,2.5,No,No,0-3 Years,Low,Excellent,Low
+V1138,2016,10,Car,No,Tier-3+/Rural,Male,16.22,12.57,22.5,Yes,No,7-10 Years,Very High,Poor,High
+V1139,2020,6,Car,No,Tier-2,Female,12.99,11.66,10.3,Yes,No,4-6 Years,High,Average,High
+V1140,2022,4,Car,No,Tier-3+/Rural,Male,15.06,13.46,10.6,Yes,No,4-6 Years,High,Average,High
+V1141,2017,9,Two-Wheeler,No,Tier-1,Male,32.64,25.49,21.9,Yes,No,7-10 Years,Very High,Poor,High
+V1142,2017,9,Car,No,Tier-2,Male,12.96,11.41,12.0,Yes,No,7-10 Years,High,Average,High
+V1143,2011,15,Two-Wheeler,No,Tier-1,Female,55.61,48.05,13.6,Yes,No,10+ Years,High,Average,High
+V1144,2025,1,Car,Yes,Tier-1,Male,15.57,15.3,1.7,No,Yes,0-3 Years,Low,Excellent,Low
+V1145,2022,4,Car,No,Tier-2,Male,21.67,19.83,8.5,No,Yes,4-6 Years,Moderate,Good,Medium
+V1146,2021,5,Car,No,Tier-1,Male,15.71,15.0,4.5,No,No,4-6 Years,Low,Excellent,Low
+V1147,2022,4,Car,No,Tier-1,Female,15.89,14.11,11.2,Yes,No,4-6 Years,High,Average,High
+V1148,2020,6,Two-Wheeler,No,Tier-2,Female,42.87,38.47,10.3,Yes,No,4-6 Years,High,Average,High
+V1149,2020,6,Two-Wheeler,No,Tier-1,Male,43.67,40.11,8.2,No,No,4-6 Years,Moderate,Good,Medium
+V1150,2019,7,Two-Wheeler,No,Tier-1,Male,47.63,43.49,8.7,No,No,7-10 Years,Moderate,Good,Medium
+V1151,2021,5,Car,No,Tier-1,Female,15.85,14.06,11.3,Yes,No,4-6 Years,High,Average,High
+V1152,2016,10,Two-Wheeler,No,Tier-2,Female,45.04,41.03,8.9,No,Yes,7-10 Years,Moderate,Good,Medium
+V1153,2024,2,Car,Yes,Tier-1,Male,18.89,18.29,3.2,No,No,0-3 Years,Low,Excellent,Low
+V1154,2023,3,Two-Wheeler,Yes,Tier-2,Male,31.5,30.34,3.7,No,No,0-3 Years,Low,Excellent,Low
+V1155,2018,8,Car,No,Tier-2,Female,19.73,19.01,3.7,No,No,7-10 Years,Low,Excellent,Low
+V1156,2020,6,Car,No,Tier-1,Female,15.21,13.53,11.1,Yes,No,4-6 Years,High,Average,High
+V1157,2015,11,Car,No,Tier-3+/Rural,Male,13.29,12.43,6.5,No,Yes,10+ Years,Moderate,Good,Medium
+V1158,2026,0,Car,Yes,Tier-1,Male,16.59,16.11,2.9,No,Yes,,Low,Excellent,Low
+V1159,2024,2,Car,Yes,Tier-1,Male,15.39,15.11,1.8,No,No,0-3 Years,Low,Excellent,Low
+V1160,2024,2,Two-Wheeler,Yes,Tier-1,Female,41.15,39.32,4.4,No,No,0-3 Years,Low,Excellent,Low
+V1161,2018,8,Two-Wheeler,No,Tier-2,Male,52.68,49.77,5.5,No,No,7-10 Years,Moderate,Good,Medium
+V1162,2016,10,Two-Wheeler,No,Tier-1,Male,44.65,41.72,6.6,No,No,7-10 Years,Moderate,Good,Medium
+V1163,2016,10,Car,No,Tier-3+/Rural,Male,18.7,15.97,14.6,Yes,Yes,7-10 Years,High,Average,High
+V1164,2014,12,Two-Wheeler,No,Tier-1,Female,50.3,44.19,12.1,Yes,Yes,10+ Years,High,Average,High
+V1165,2014,12,Car,No,Tier-2,Female,18.35,17.02,7.2,No,Yes,10+ Years,Moderate,Good,Medium
+V1166,2013,13,Car,No,Tier-1,Female,20.26,16.94,16.4,Yes,No,10+ Years,Very High,Poor,High
+V1167,2026,0,Car,Yes,Tier-1,Male,17.83,17.65,1.0,No,No,,Low,Excellent,Low
+V1168,2013,13,Car,No,Tier-1,Female,16.5,14.96,9.3,No,No,10+ Years,Moderate,Good,Medium
+V1169,2015,11,Two-Wheeler,No,Tier-2,Female,34.34,30.42,11.4,Yes,No,10+ Years,High,Average,High
+V1170,2023,3,Car,Yes,Tier-1,Male,15.73,15.13,3.8,No,No,0-3 Years,Low,Excellent,Low
+V1171,2020,6,Car,No,Tier-3+/Rural,Male,16.1,14.03,12.9,Yes,No,4-6 Years,High,Average,High
+V1172,2022,4,Two-Wheeler,No,Tier-2,Female,54.81,48.06,12.3,Yes,No,4-6 Years,High,Average,High
+V1173,2021,5,Car,No,Tier-3+/Rural,Male,20.87,19.08,8.5,No,No,4-6 Years,Moderate,Good,Medium
+V1174,2024,2,Two-Wheeler,Yes,Tier-1,Male,56.0,55.68,0.6,No,No,0-3 Years,Low,Excellent,Low
+V1175,2021,5,Car,No,Tier-3+/Rural,Male,14.64,13.15,10.2,Yes,No,4-6 Years,High,Average,High
+V1176,2020,6,Two-Wheeler,No,Tier-2,Male,29.93,25.92,13.4,Yes,No,4-6 Years,High,Average,High
+V1177,2022,4,Two-Wheeler,No,Tier-2,Male,25.0,21.82,12.7,Yes,No,4-6 Years,High,Average,High
+V1178,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,32.76,29.36,10.4,Yes,No,7-10 Years,High,Average,High
+V1179,2018,8,Two-Wheeler,No,Tier-2,Male,44.84,42.41,5.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V1180,2019,7,Two-Wheeler,No,Tier-3+/Rural,Female,44.47,41.17,7.4,No,Yes,7-10 Years,Moderate,Good,Medium
+V1181,2016,10,Two-Wheeler,No,Tier-2,Male,50.07,38.7,22.7,Yes,Yes,7-10 Years,Very High,Poor,High
+V1182,2023,3,Car,Yes,Tier-1,Female,14.01,13.79,1.6,No,No,0-3 Years,Low,Excellent,Low
+V1183,2017,9,Car,No,Tier-2,Female,16.39,14.94,8.8,No,No,7-10 Years,Moderate,Good,Medium
+V1184,2015,11,Two-Wheeler,No,Tier-2,Male,41.7,34.09,18.2,Yes,Yes,10+ Years,Very High,Poor,High
+V1185,2017,9,Car,No,Tier-3+/Rural,Male,14.87,13.08,12.1,Yes,No,7-10 Years,High,Average,High
+V1186,2023,3,Car,Yes,Tier-3+/Rural,Female,18.71,18.37,1.8,No,No,0-3 Years,Low,Excellent,Low
+V1187,2018,8,Car,No,Tier-1,Male,19.87,17.17,13.6,Yes,No,7-10 Years,High,Average,High
+V1188,2021,5,Car,No,Tier-1,Male,18.91,16.95,10.4,Yes,No,4-6 Years,High,Average,High
+V1189,2023,3,Car,Yes,Tier-1,Male,15.17,14.77,2.6,No,No,0-3 Years,Low,Excellent,Low
+V1190,2013,13,Two-Wheeler,No,Tier-2,Female,38.04,34.68,8.8,No,Yes,10+ Years,Moderate,Good,Medium
+V1191,2022,4,Two-Wheeler,No,Tier-1,Male,40.66,34.5,15.1,Yes,Yes,4-6 Years,Very High,Poor,High
+V1192,2018,8,Two-Wheeler,No,Tier-2,Male,53.6,48.81,8.9,No,Yes,7-10 Years,Moderate,Good,Medium
+V1193,2016,10,Car,No,Tier-2,Female,18.02,14.36,20.3,Yes,No,7-10 Years,Very High,Poor,High
+V1194,2021,5,Car,No,Tier-3+/Rural,Male,16.44,14.52,11.7,Yes,No,4-6 Years,High,Average,High
+V1195,2024,2,Two-Wheeler,Yes,Tier-1,Male,52.41,51.11,2.5,No,Yes,0-3 Years,Low,Excellent,Low
+V1196,2018,8,Car,No,Tier-2,Male,20.37,18.85,7.5,No,No,7-10 Years,Moderate,Good,Medium
+V1197,2020,6,Two-Wheeler,No,Tier-1,Male,46.68,40.45,13.3,Yes,No,4-6 Years,High,Average,High
+V1198,2017,9,Car,No,Tier-3+/Rural,Male,16.75,13.3,20.6,Yes,No,7-10 Years,Very High,Poor,High
+V1199,2020,6,Two-Wheeler,No,Tier-1,Male,53.29,51.49,3.4,No,No,4-6 Years,Low,Excellent,Low
+V1200,2021,5,Car,No,Tier-1,Male,12.99,11.61,10.6,Yes,No,4-6 Years,High,Average,High
